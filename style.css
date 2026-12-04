@@ -1092,6 +1092,10 @@ tr.row-7dtd td:first-child {
   font-weight: 700;
 }
 
+.dc-input-bar--sm {
+  font-size: 11px;
+}
+
 .dc-cursor {
   display: inline-block;
   width: 2px;

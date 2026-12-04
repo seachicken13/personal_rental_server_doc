@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>免責事項 — ちょい鯖（ChoiSaba）</title>
+  <meta name="description" content="ちょい鯖（ChoiSaba）の免責事項です。クラウドインフラ起因の起動遅延・中断、ゲーム内アイテム・挙動・負荷による障害、MOD利用時のリスクについて運営者が責任を負わない範囲を定めています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+JP:wght@400;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-mark">ちょい鯖（ChoiSaba）</a>
+      <nav class="site-nav" aria-label="主要ナビゲーション">
+        <a href="index.html#pricing">料金体系</a>
+        <a href="terms.html">利用規約</a>
+        <a href="tokushoho.html">特商法表記</a>
+        <a href="privacy.html">プライバシー</a>
+      </nav>
+      <a href="refund.html" class="header-cta">返金・解約案内</a>
+    </div>
+  </header>
+
+  <section class="doc-hero">
+    <div class="container-prose">
+      <p class="doc-breadcrumb">
+        <a href="index.html">トップ</a>
+        <span aria-hidden="true">/</span>
+        <span>免責事項</span>
+      </p>
+      <h1>免責事項</h1>
+      <p class="doc-meta">
+        <span>対象サービス：ちょい鯖（ChoiSaba）</span>
+        <span aria-hidden="true">·</span>
+        <span>制定日：2026年12月7日</span>
+        <span aria-hidden="true">·</span>
+        <span>最終改定日：2026年12月7日</span>
+      </p>
+    </div>
+  </section>
+
+  <main class="doc-main">
+    <div class="container-prose">
+      <div class="doc-surface">
+        <p style="margin-top: 0; color: var(--ink-secondary);">
+          本ページは、ちょい鯖（ChoiSaba）の運営者（以下「運営者」といいます）が責任を負わない事項を定めたものです。本ページに記載された事項については、運営者は補償・対応・調査のいずれも行いません。サービス利用前に必ずご確認ください。
+        </p>
+
+        <div class="notice-box notice-warning" role="note" style="margin-bottom: 2rem;">
+          <strong>お問い合わせ対応について：</strong>以下に列挙した事項に関するお問い合わせには、いかなる内容であっても運営者は返答・対処・補償を行いません。これはサービスのルールとして定めるものです。
+        </div>
+
+        <nav class="doc-toc" aria-label="目次">
+          <p class="doc-toc-title">目次</p>
+          <ol>
+            <li><a href="#sec1">1. クラウドインフラ起因の起動遅延・中断</a></li>
+            <li><a href="#sec2">2. ゲーム内コンテンツ・挙動・負荷障害</a></li>
+            <li><a href="#sec3">3. MOD・外部コンテンツの利用</a></li>
+            <li><a href="#sec4">4. データ保全・バックアップ</a></li>
+            <li><a href="#sec5">5. 損害賠償の上限</a></li>
+          </ol>
+        </nav>
+
+        <article id="sec1" class="doc-article">
+          <h2>1. クラウドインフラ起因の起動遅延・中断</h2>
+          <p>本サービスはコストを抑えるために Google Cloud の Spot VM（低優先度の仮想マシン）を使用しています。Spot VM はクラウド事業者のインフラ都合により制約を受ける性質を持つため、以下の事象が発生することがあります。</p>
+          <ul>
+            <li><strong>起動遅延・起動失敗：</strong>Spot VM の在庫が特定のリージョン・ゾーンで枯渇している場合、<span class="inline-code">/start</span> を実行してもサーバーが起動できない、または通常より大幅に時間がかかることがあります。複数ゾーンへの自動リトライを行いますが、すべてのゾーンで在庫がない場合は起動を中止します。</li>
+            <li><strong>稼働中の強制中断（プリエンプション）：</strong>プレイ中であっても、クラウド事業者の都合によりサーバーが予告なく強制終了されることがあります。</li>
+            <li><strong>IP アドレスの変更：</strong>サーバーは起動のたびに異なる IP アドレスが割り当てられます。再接続が必要になる場合があります。</li>
+            <li><strong>稼働台数上限によるブロック：</strong>システム全体の同時稼働台数が上限に達している場合、一時的に起動できないことがあります。</li>
+          </ul>
+          <p>上記はいずれも本サービスの仕様であり、運営者の過失ではありません。起動できなかった場合の稼働料は請求されませんが、起動遅延・中断自体に対する補償・代替提供・優先対応は行いません。</p>
+        </article>
+
+        <article id="sec2" class="doc-article">
+          <h2>2. ゲーム内コンテンツ・挙動・負荷障害</h2>
+          <p>本サービスはゲームサーバーを動作させるインフラ環境の提供のみを行います。ゲームの中で起きることに対して、運営者は一切の関与・責任・補償を負いません。</p>
+
+          <h3 style="font-size: 1rem; margin-top: 1.5rem; margin-bottom: 0.5rem; color: var(--ink);">ゲーム内コンテンツ・進行の消失</h3>
+          <ul>
+            <li>クラッシュ、強制中断、巻き戻り等によるアイテム・ストレージ・進行状況・建造物の消失または破損</li>
+            <li>ゲームソフトウェア側のバグ・仕様変更によるワールド破損やセーブデータの不整合</li>
+            <li>Minecraft のアップデート等によるチャンク境界問題、エンティティ消失、各種既知の不具合</li>
+          </ul>
+
+          <h3 style="font-size: 1rem; margin-top: 1.5rem; margin-bottom: 0.5rem; color: var(--ink);">プレイヤー間のトラブル</h3>
+          <ul>
+            <li>メンバー間のアイテム窃盗、建造物の破壊（グリーフィング）、PvP による死亡・損失</li>
+            <li>代表者による設定変更・OP 権限付与・メンバーのキックなど、グループ内の権限行使に起因するトラブル</li>
+            <li>ホワイトリスト外のプレイヤーが意図せず参加できた場合のトラブル</li>
+          </ul>
+
+          <h3 style="font-size: 1rem; margin-top: 1.5rem; margin-bottom: 0.5rem; color: var(--ink);">過負荷・クラッシュ</h3>
+          <ul>
+            <li>チャンク大量生成・大規模 TNT 爆発・レッドストーン無限ループ・エンティティ大量スポーンなど、極端な負荷をかける操作によるサーバークラッシュおよびそれに伴うデータ損失</li>
+            <li>OOM（メモリ不足）クラッシュ。特に MOD パック・大規模ワールドではメモリを圧迫しやすく、強制終了が発生する場合があります。</li>
+            <li>大量のプレイヤーが同時接続した場合の TPS 低下・タイムアウト・クラッシュ</li>
+            <li>サーバーへの意図的または無意識の負荷行為によって発生した稼働時間の消費および残高減算</li>
+          </ul>
+
+          <p>これらのゲーム内事象によるアイテム・進行状況の回復、プレイヤー間トラブルへの仲裁、過負荷に起因するクラッシュ前後のデータ補填は、いずれも運営者の対応範囲外です。グループ内の運用ルールはメンバー間で事前に決めてください。</p>
+        </article>
+
+        <article id="sec3" class="doc-article">
+          <h2>3. MOD・外部コンテンツの利用</h2>
+          <ul>
+            <li>サードパーティ製 MOD・Modpack の導入によって生じた不具合、クラッシュ、ワールド破損、ゲームクライアントへの影響</li>
+            <li>MOD のバージョン非互換、競合、または Minecraft 本体のアップデートによる動作不能</li>
+            <li>MOD・Modpack のライセンス違反、著作権侵害に関する第三者からの申立て</li>
+            <li>Modrinth・CurseForge 等の外部プラットフォームの障害・仕様変更により Modpack の取得・適用ができない場合</li>
+          </ul>
+          <p>MOD 環境に起因するいかなるトラブルも運営者は関与しません。MOD の選定・ライセンス確認・クライアント配布はグループ内で責任を持って行ってください。</p>
+        </article>
+
+        <article id="sec4" class="doc-article">
+          <h2>4. データ保全・バックアップ</h2>
+          <p>運営者は以下のデータ保全処理を提供しますが、完全なデータ保護を保証するものではありません。</p>
+          <ul>
+            <li>稼働中の 10分間隔スナップショット保存（非同期）</li>
+            <li>Spot VM 中断検知時の最大 30秒緊急退避処理</li>
+            <li><span class="inline-code">/stop</span> または自動停止時のグレースフルセーブ＆GCS アップロード</li>
+          </ul>
+          <p>プリエンプション発生タイミング・クラッシュの種類によっては、最大数分間のプレイデータが失われる可能性があります。重要なワールドや進行状況は、<span class="inline-code">/backup</span> コマンドを使ってご自身の端末にも定期的にバックアップしてください。バックアップの取得はグループ代表者の責任において行うものとします。</p>
+          <p>運営者によるデータ復旧作業・スナップショットの個別提供は行いません。</p>
+        </article>
+
+        <article id="sec5" class="doc-article">
+          <h2>5. 損害賠償の上限</h2>
+          <p>運営者の責めに帰すべき事由により利用者に損害が生じた場合であっても、運営者の損害賠償責任は、当該損害が発生した月の直近 1か月間に利用者が本サービスへ支払った利用料金の総額（または直近の対象チャージ金額のいずれか高い額）を上限とします。ただし、運営者に故意または重過失がある場合、および消費者契約法その他の強行法規により本項の適用が制限される場合は、当該法令の許容する最大限の範囲でのみ本項を適用します。</p>
+          <p>本ページに記載の免責事項は、<a href="terms.html#art14">利用規約第14条</a>と合わせて適用されます。</p>
+        </article>
+
+        <div class="eula-box" role="note">
+          <p class="eula-en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+          <p class="eula-ja">ご不明な点は<a href="tokushoho.html">特定商取引法に基づく表記</a>記載の連絡先、または Discord サポート窓口までご連絡ください。ただし、本ページ記載の事項に該当するお問い合わせには返答いたしかねます。</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <strong style="color: var(--ink);">ちょい鯖（ChoiSaba）</strong>
+        <nav class="footer-links" aria-label="フッターナビゲーション">
+          <a href="index.html">トップ</a>
+          <a href="terms.html">利用規約</a>
+          <a href="tokushoho.html">特定商取引法に基づく表記</a>
+          <a href="privacy.html">プライバシーポリシー</a>
+          <a href="refund.html">返金・解約ポリシー</a>
+          <a href="disclaimer.html" aria-current="page">免責事項</a>
+        </nav>
+      </div>
+      <p class="footer-disclaimer">
+        NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.<br>
+        &copy; ちょい鯖（ChoiSaba）運営事務局
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

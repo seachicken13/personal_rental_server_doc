@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>返金・解約・残高有効期限ポリシー — ちょい鯖（ChoiSaba）</title>
+  <meta name="description" content="ちょい鯖（ChoiSaba）の返金条件、グループ終了（/delete）手順、残高区分と消費順序、有効期限（180日/7日）、および障害時の救済基準をご案内します。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+JP:wght@400;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-mark">ちょい鯖（ChoiSaba）</a>
+      <nav class="site-nav" aria-label="主要ナビゲーション">
+        <a href="index.html#pricing">料金体系</a>
+        <a href="terms.html">利用規約</a>
+        <a href="tokushoho.html">特商法表記</a>
+        <a href="privacy.html">プライバシー</a>
+      </nav>
+      <a href="refund.html" class="header-cta" aria-current="page">返金・解約案内</a>
+    </div>
+  </header>
+
+  <section class="doc-hero">
+    <div class="container-prose">
+      <p class="doc-breadcrumb">
+        <a href="index.html">トップ</a>
+        <span aria-hidden="true">/</span>
+        <span>返金・解約・残高有効期限ポリシー</span>
+      </p>
+      <h1>返金・解約・残高有効期限ポリシー</h1>
+      <p class="doc-meta">
+        <span>対象サービス：ちょい鯖（ChoiSaba）</span>
+        <span aria-hidden="true">·</span>
+        <span>制定日：<span class="placeholder-field">[要記入：2026年○月○日]</span></span>
+        <span aria-hidden="true">·</span>
+        <span>最終改定日：<span class="placeholder-field">[要記入：2026年○月○日]</span></span>
+      </p>
+    </div>
+  </section>
+
+  <main class="doc-main">
+    <div class="container-prose">
+      <div class="doc-surface">
+        <div class="notice-box notice-warn" role="note" style="margin-top: 0;">
+          <strong>公開前の法務確認メモ（公開時にこの枠は削除してください）：</strong>
+          現在の仕様・実装では、追加チャージ時に既存の購入残高・ボーナス残高の有効期限も「最終チャージ日から180日」へ延長されます。資金決済法上の「発行から6ヶ月（180日）以内の適用除外」を厳格に維持したい場合、<strong>既存ロットの期限を延長せず「各チャージ日から180日固定」にする運用</strong>が推奨されます（特に未使用残高総額が1,000万円に近づく規模を見込む場合）。本番公開前に専門家へご確認のうえ、方針を変更する場合は本ページとコードの双方を一致させてください。
+        </div>
+
+        <nav class="doc-toc" aria-label="目次">
+          <p class="doc-toc-title">目次</p>
+          <ol>
+            <li><a href="#r1">1. 返金の対象・対象外</a></li>
+            <li><a href="#r2">2. グループ終了（/delete）と返金の流れ</a></li>
+            <li><a href="#r3">3. 残高区分・消費順序・有効期限</a></li>
+            <li><a href="#r4">4. 二重決済・誤請求・障害時の救済</a></li>
+            <li><a href="#r5">5. 返金反映の目安と手数料</a></li>
+            <li><a href="#r6">6. 利用履歴の確認とお問い合わせ</a></li>
+          </ol>
+        </nav>
+
+        <article id="r1" class="doc-article">
+          <h2>1. 返金の対象・対象外</h2>
+          <p>
+            グループを終了（解約）される場合、代表者による終了確定手続きに基づき、以下の区分に従って返金を取り扱います。なお、法令上返金が求められる場合は本ポリシーの定めに優先して返金します。
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>区分</th>
+                  <th>返金可否</th>
+                  <th>補足</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>未使用の購入残高</strong><br>（有効期限内のチャージ残高）</td>
+                  <td><strong>返金対象</strong></td>
+                  <td>元の決済（Stripe PaymentIntent）に紐づけて支払元へ返金します。1円未満の端数は切り捨てず、実際の未使用購入額に基づき計算します。</td>
+                </tr>
+                <tr>
+                  <td><strong>初回お試し残高（100円分）</strong></td>
+                  <td>返金対象外</td>
+                  <td>無料付与された体験用残高のため換金・返金の対象外です。</td>
+                </tr>
+                <tr>
+                  <td><strong>初回チャージ増量ボーナス（200円分）</strong></td>
+                  <td>返金対象外</td>
+                  <td>特典として無償付与された残高のため換金・返金の対象外です。</td>
+                </tr>
+                <tr>
+                  <td><strong>利用済みのサーバー稼働料・メンバー登録枠料</strong></td>
+                  <td>返金対象外</td>
+                  <td>デジタル役務提供済みのため、原則として返品・返金はできません（下記「4. 二重決済・誤請求・障害時の救済」に該当する場合を除く）。</td>
+                </tr>
+                <tr>
+                  <td><strong>有効期限を経過して失効した残高</strong></td>
+                  <td>返金対象外</td>
+                  <td>期限到来時に自動失効するため返金対象外となります。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article id="r2" class="doc-article">
+          <h2>2. グループ終了（<span class="inline-code">/delete</span>）と返金の流れ</h2>
+          <p>本サービスには月額自動更新の定期課金はありませんが、利用終了と未使用購入残高の返金をご希望の場合は、グループ代表者が以下の手順で手続きを行えます。</p>
+          <ol>
+            <li><strong>Step 1（事前確認）：</strong>Discord で <span class="inline-code">/delete</span> を実行します。代表者本人にのみ表示される画面にて、<strong>返金見込額・データ削除予定日（30日後）・操作が取り消せないこと</strong>を確認できます。</li>
+            <li><strong>Step 2（終了確定）：</strong>確認画面の「終了を確定する」ボタンを押すと、グループが終了処理状態（<span class="inline-code">CLOSING</span>）へ移行し、新規起動・招待・課金が停止します。サーバー稼働中の場合は安全停止および最終バックアップを行います。</li>
+            <li><strong>Step 3（Stripe 返金実行）：</strong>購入ロットごとの残高と消費履歴を照合し、二重返金を防止する仕組みのもとで未使用購入残高を元の決済手段へ Stripe 経由で返金処理します。</li>
+            <li><strong>Step 4（ワールド退避と完全削除）：</strong>終了確定時に 7日間有効なワールド・MOD ダウンロードリンクを代表者へ発行します。終了確定から 30日後にすべてのワールド・スナップショット・MOD ファイルを完全削除し、識別情報を削除・匿名化します。</li>
+          </ol>
+        </article>
+
+        <article id="r3" class="doc-article">
+          <h2>3. 残高区分・消費順序・有効期限</h2>
+          <p>残高は 3つの区分で厳密に管理され、サーバー稼働料やメンバー登録枠の支払い時には <strong>①無料お試し残高 → ②ボーナス残高 → ③購入残高（有効期限が早いロットから）</strong> の順に自動消費されます。</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>残高・枠の区分</th>
+                  <th>有効期限</th>
+                  <th>追加チャージ時の延長</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>初回お試し残高</strong></td>
+                  <td class="num">付与日から 7日間</td>
+                  <td>延長されません</td>
+                </tr>
+                <tr>
+                  <td><strong>ボーナス残高</strong></td>
+                  <td class="num">最終チャージ日から 180日間</td>
+                  <td>有効期限内の追加チャージで 180日間に更新</td>
+                </tr>
+                <tr>
+                  <td><strong>購入残高</strong></td>
+                  <td class="num">最終チャージ日から 180日間</td>
+                  <td>有効期限内の追加チャージで 180日間に更新</td>
+                </tr>
+                <tr>
+                  <td><strong>メンバー登録枠</strong></td>
+                  <td class="num">購入・延長時点から 30日間</td>
+                  <td><span class="inline-code">/slots</span> の再購入により更新</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article id="r4" class="doc-article">
+          <h2>4. 二重決済・誤請求・障害時の救済</h2>
+          <ul>
+            <li><strong>起動失敗時の 0円保証：</strong><span class="inline-code">/start</span> の受付から 5分以内にゲームサーバーが正常起動（<span class="inline-code">RUNNING</span>）できない場合は自動で仮想マシンを削除し、稼働料は一切請求しません。</li>
+            <li><strong>停止処理中および Spot 中断時の非課金：</strong><span class="inline-code">/stop</span> 受付後・無人15分停止開始後のセーブや退避処理時間は課金しません。クラウド都合の Spot VM 中断が発生した場合は、最後に正常稼働を確認できた時刻までを精算対象とします。</li>
+            <li><strong>二重決済・誤請求・運営側障害への対応：</strong>通信不具合やシステム障害等により二重決済、誤請求、または運営者側の責めに帰すべき障害で正常に利用できなかった期間が生じた場合は、台帳記録および決済履歴を確認のうえ、Stripe での決済取消・返金または残高調整により適切に救済します。</li>
+          </ul>
+        </article>
+
+        <article id="r5" class="doc-article">
+          <h2>5. 返金反映の目安と手数料</h2>
+          <ul>
+            <li><strong>返金手数料：</strong>正規の返金手続きにおいて、お客様へ返金手数料を上乗せすることはありません。</li>
+            <li><strong>反映時期の目安：</strong>Stripe 上で返金処理が完了した後、ご利用のクレジットカード会社または決済事業者の処理タイミングにより、通常 <strong>5〜10営業日程度</strong> で明細へ反映または相殺されます（カード会社の締日により翌月以降の相殺となる場合があります）。</li>
+          </ul>
+        </article>
+
+        <article id="r6" class="doc-article">
+          <h2>6. 利用履歴の確認とお問い合わせ</h2>
+          <p>
+            グループ代表者は Discord 上で <span class="inline-code">/history</span> を実行することにより、チャージ、メンバー枠購入、稼働料、返金および運営調整の履歴をいつでも円表示（本人のみ閲覧可能・カード番号非表示）で確認できます。
+          </p>
+          <div class="notice-box">
+            <strong>返金・請求に関するお問い合わせ窓口：</strong><br>
+            1. 公式 Discord サポートチャンネル（<span class="inline-code">#support</span> / <span class="inline-code">/support</span>）<br>
+            2. メールアドレス：<span class="placeholder-field">[要記入：support@example.com]</span><br>
+            ※お問い合わせの際は、対象グループID・Discord サーバー名・発生日時をお知らせいただくと確認がスムーズです。
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <strong style="color: var(--ink);">ちょい鯖（ChoiSaba）</strong>
+        <nav class="footer-links" aria-label="フッターナビゲーション">
+          <a href="index.html">トップ</a>
+          <a href="terms.html">利用規約</a>
+          <a href="tokushoho.html">特定商取引法に基づく表記</a>
+          <a href="privacy.html">プライバシーポリシー</a>
+          <a href="refund.html">返金・解約ポリシー</a>
+        </nav>
+      </div>
+      <p class="footer-disclaimer">
+        NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.<br>
+        &copy; ちょい鯖（ChoiSaba）運営事務局
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

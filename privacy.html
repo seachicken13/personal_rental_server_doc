@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー — ちょい鯖（ChoiSaba）</title>
+  <meta name="description" content="ちょい鯖（ChoiSaba）における利用者情報・Discord ID・MCID・決済識別子・ワールドデータの取扱い、外部委託先、および解約後30日でのデータ削除・匿名化方針を定めています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+JP:wght@400;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-mark">ちょい鯖（ChoiSaba）</a>
+      <nav class="site-nav" aria-label="主要ナビゲーション">
+        <a href="index.html#pricing">料金体系</a>
+        <a href="terms.html">利用規約</a>
+        <a href="tokushoho.html">特商法表記</a>
+        <a href="privacy.html" aria-current="page">プライバシー</a>
+      </nav>
+      <a href="refund.html" class="header-cta">返金・解約案内</a>
+    </div>
+  </header>
+
+  <section class="doc-hero">
+    <div class="container-prose">
+      <p class="doc-breadcrumb">
+        <a href="index.html">トップ</a>
+        <span aria-hidden="true">/</span>
+        <span>プライバシーポリシー</span>
+      </p>
+      <h1>プライバシーポリシー</h1>
+      <p class="doc-meta">
+        <span>対象サービス：ちょい鯖（ChoiSaba）</span>
+        <span aria-hidden="true">·</span>
+        <span>制定日：<span class="placeholder-field">[要記入：2026年○月○日]</span></span>
+        <span aria-hidden="true">·</span>
+        <span>最終改定日：<span class="placeholder-field">[要記入：2026年○月○日]</span></span>
+      </p>
+    </div>
+  </section>
+
+  <main class="doc-main">
+    <div class="container-prose">
+      <div class="doc-surface">
+        <p style="margin-top: 0; color: var(--ink-secondary);">
+          <span class="placeholder-field">[要記入：事業者名または運営者名]</span>（以下「運営者」といいます）は、ゲームサーバーホスティングサービス「ちょい鯖（ChoiSaba）」（以下「本サービス」といいます）における利用者の個人情報および利用者データの取扱いについて、個人情報の保護に関する法律（個人情報保護法）その他の関係法令を遵守し、以下のとおりプライバシーポリシーを定めます。
+        </p>
+
+        <nav class="doc-toc" aria-label="目次">
+          <p class="doc-toc-title">目次</p>
+          <ol>
+            <li><a href="#p1">1. 取得する情報</a></li>
+            <li><a href="#p2">2. 利用目的</a></li>
+            <li><a href="#p3">3. 外部サービスの利用・業務委託（国外移転を含む）</a></li>
+            <li><a href="#p4">4. 第三者提供の制限</a></li>
+            <li><a href="#p5">5. データの保管期間・削除および匿名化</a></li>
+            <li><a href="#p6">6. 安全管理措置</a></li>
+            <li><a href="#p7">7. 開示・訂正・削除等の請求方法</a></li>
+            <li><a href="#p8">8. 本ポリシーの改定・お問い合わせ窓口</a></li>
+          </ol>
+        </nav>
+
+        <article id="p1" class="doc-article">
+          <h2>1. 取得する情報</h2>
+          <p>運営者は、本サービスの提供に必要な範囲で以下の情報を取得します。</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>区分</th>
+                  <th>取得する主な項目</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Discord 関連情報</strong></td>
+                  <td>Discord ユーザーID、Discord サーバーID（Guild ID）、スラッシュコマンド実行履歴および入力パラメータ、サポート問い合わせ内容。</td>
+                </tr>
+                <tr>
+                  <td><strong>ゲーム関連識別子・設定</strong></td>
+                  <td>ホワイトリストや OP 権限付与のために登録されたプレイヤーID（Minecraft Java版 MCID 等）、ゲームサーバー設定（難易度・ゲームモード・シード値・導入 MOD 情報等）。</td>
+                </tr>
+                <tr>
+                  <td><strong>決済・台帳関連情報</strong></td>
+                  <td>Stripe Checkout Session ID、PaymentIntent ID、チャージ金額、返金ID・返金額、稼働時間に基づく利用履歴（台帳データ）。<br><span style="font-size: 0.85rem; color: var(--ink-muted);">※クレジットカード番号・有効期限・セキュリティコード等のカード決済情報は Stripe, Inc. が直接処理し、本サービスのサーバーでは一切取得・保持しません。</span></td>
+                </tr>
+                <tr>
+                  <td><strong>ワールド・MODデータ</strong></td>
+                  <td>ゲームサーバーのワールドセーブデータ、10分間隔スナップショット、利用者がアップロードした個別 MOD ファイル（<span class="inline-code">.jar</span> / <span class="inline-code">.zip</span>）。</td>
+                </tr>
+                <tr>
+                  <td><strong>運用・セキュリティログ</strong></td>
+                  <td>仮想マシンの起動・停止履歴、1分間隔ハートビートの接続人数、初回お試し残高の重複受給判定記録（サーバーID・代表者ID・アカウント作成日時の検証結果）。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article id="p2" class="doc-article">
+          <h2>2. 利用目的</h2>
+          <p>取得した情報は、以下の目的の範囲内でのみ利用します。</p>
+          <ol>
+            <li>ゲームサーバーの起動・停止・ホワイトリスト制御・ワールド保存および復元の実行</li>
+            <li>プリペイド残高の管理、稼働時間に応じた自動精算、メンバー登録枠の管理および <span class="inline-code">/history</span> による利用履歴表示</li>
+            <li>Stripe を通じたチャージ決済およびグループ終了時・誤請求時の返金処理</li>
+            <li>初回お試し残高の重複取得防止、利用規約違反・不正アクセス・異常稼働の検知と防止</li>
+            <li>Discord サポート窓口および AIサポート（参照専用診断）による問い合わせ対応・障害調査</li>
+            <li>日次運営集計によるサービス品質の維持・改善および法令上の会計・税務記録の保存</li>
+          </ol>
+        </article>
+
+        <article id="p3" class="doc-article">
+          <h2>3. 外部サービスの利用・業務委託（国外移転を含む）</h2>
+          <p>
+            本サービスは、インフラ運用・決済・通知・サポート自動化の実現のため、以下の外部事業者のクラウドサービスを利用しています。これらの事業者は米国その他の外国に所在し、または外国のサーバーでデータを処理する場合があります。各社のデータ保護体制については各事業者のプライバシーポリシーをご確認ください。
+          </p>
+          <ul>
+            <li><strong>Google Cloud（Google LLC）：</strong>Cloud Run、Cloud Firestore、Cloud Storage、Compute Engine（主に東京リージョン <span class="inline-code">asia-northeast1</span> にてワールドデータ・台帳・仮想マシンを処理・保管します）。</li>
+            <li><strong>Stripe, Inc.：</strong>プリペイド残高のクレジットカード等決済処理および返金処理。</li>
+            <li><strong>Discord, Inc.：</strong>スラッシュコマンド（Interactions）の送受信およびサーバー起動・停止等の通知配信。</li>
+            <li><strong>Google LLC（Gemini API）：</strong><span class="inline-code">/support</span> およびサポートチャンネルにおける自動診断・回答生成、ならびに運営向け日次要約の生成。なお、AIサポートは質問者本人の <span class="inline-code">discord_id</span> に紐づくグループの参照情報（残高・稼働状態・直近履歴）のみを参照し、残高変更や他者データ参照は行いません。</li>
+          </ul>
+        </article>
+
+        <article id="p4" class="doc-article">
+          <h2>4. 第三者提供の制限</h2>
+          <p>運営者は、次に掲げる場合を除き、あらかじめ利用者の同意を得ることなく個人情報を第三者に提供しません。</p>
+          <ol>
+            <li>法令に基づく場合（裁判所・警察・税務署等からの適法な照会を含む）</li>
+            <li>人の生命、身体または財産の保護のために必要がある場合であって、本人の同意を得ることが困難であるとき</li>
+            <li>利用目的の達成に必要な範囲内で、決済代行・クラウド基盤等の業務委託先に取扱いを委託する場合</li>
+            <li>不正決済（チャージバック等）の調査・対応のため、決済代行事業者またはカード会社へ必要な取引記録を提供する場合</li>
+          </ol>
+        </article>
+
+        <article id="p5" class="doc-article">
+          <h2>5. データの保管期間・削除および匿名化</h2>
+          <ol>
+            <li><strong>グループ稼働・継続中：</strong>ワールドデータ、スナップショット、MODファイルおよびグループ設定を安全に保管します。</li>
+            <li><strong>グループ終了（<span class="inline-code">/delete</span>）後 30日間：</strong>利用者がデータを手元へ退避できるよう、最新ワールドおよび導入済み MOD をダウンロード可能な状態で保管します（終了確定時に 7日間有効なダウンロードリンクを発行します）。</li>
+            <li><strong>終了確定から 30日経過後：</strong>日次自動削除バッチにより、Cloud Storage 上の最新ワールド・スナップショット・MODファイルをすべて削除します。また、グループデータ内の Discord ID、Guild ID、MCID 等の識別情報を削除または匿名化します。</li>
+            <li><strong>法定保存記録の分離保管：</strong>決済、返金、会計・税務および紛争対応上必要な最小限の取引記録（金額、日時、Stripe決済ID・返金ID等）は、グループデータから分離した記録領域（<span class="inline-code">billing_records</span>）へ移し、法令上必要な保存期間（原則 7年間等）経過後に削除します。</li>
+          </ol>
+        </article>
+
+        <article id="p6" class="doc-article">
+          <h2>6. 安全管理措置</h2>
+          <p>運営者は、利用者データの漏えい、滅失または毀損を防止するため、以下の技術的・組織的安全管理措置を講じています。</p>
+          <ul>
+            <li>すべての API 通信・Webhook 通信・バックアップ転送における HTTPS（TLS）暗号化</li>
+            <li>Discord Interactions の Ed25519 署名検証、Stripe Webhook の HMAC 署名検証、および内部管理エンドポイントのトークン／OIDC 認証</li>
+            <li>ゲームサーバー管理用 RCON ポート（25575）のインターネット非公開化および Sidecar 経由のローカル制御</li>
+            <li>ワールド・MOD ダウンロード用の一時署名付きURL（有効期限付き）の発行および、チャット画面上での機密応答の本人のみ表示（Ephemeral）</li>
+            <li>AIサポートへの参照専用（Read-Only）権限分離および、すべての残高変動に対する監査可能な台帳記録</li>
+          </ul>
+        </article>
+
+        <article id="p7" class="doc-article">
+          <h2>7. 開示・訂正・削除等の請求方法</h2>
+          <ul>
+            <li><strong>利用履歴・残高の確認：</strong>代表者は Discord 上で <span class="inline-code">/history</span> および <span class="inline-code">/status</span> を実行することで、いつでも本人のみ閲覧可能な形式で確認できます。</li>
+            <li><strong>データの削除：</strong>代表者は <span class="inline-code">/delete</span> を実行することで、グループの終了および 30日後のデータ完全削除・匿名化を申請できます。</li>
+            <li><strong>その他の法令に基づく請求：</strong>個人情報の開示、訂正、利用停止または削除をご希望の場合は、下記の窓口までご連絡ください。ご本人確認のうえ、法令に従い速やかに対応します。</li>
+          </ul>
+        </article>
+
+        <article id="p8" class="doc-article">
+          <h2>8. 本ポリシーの改定・お問い合わせ窓口</h2>
+          <p>
+            本ポリシーの内容は、法令改正やサービス仕様の変更に応じて改定することがあります。重要な変更がある場合は本サイトまたは Discord にて周知します。
+          </p>
+          <div class="notice-box">
+            <strong>個人情報に関するお問い合わせ窓口：</strong><br>
+            ちょい鯖（ChoiSaba）運営事務局<br>
+            メールアドレス：<span class="placeholder-field">[要記入：support@example.com]</span><br>
+            事業者情報：<a href="tokushoho.html">特定商取引法に基づく表記</a>をご参照ください。
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <strong style="color: var(--ink);">ちょい鯖（ChoiSaba）</strong>
+        <nav class="footer-links" aria-label="フッターナビゲーション">
+          <a href="index.html">トップ</a>
+          <a href="terms.html">利用規約</a>
+          <a href="tokushoho.html">特定商取引法に基づく表記</a>
+          <a href="privacy.html">プライバシーポリシー</a>
+          <a href="refund.html">返金・解約ポリシー</a>
+        </nav>
+      </div>
+      <p class="footer-disclaimer">
+        NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.<br>
+        &copy; ちょい鯖（ChoiSaba）運営事務局
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

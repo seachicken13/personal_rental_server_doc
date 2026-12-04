@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>対応ゲーム別仕様・設定ガイド — ちょい鯖（ChoiSaba）</title>
+  <meta name="description" content="ちょい鯖（ChoiSaba）で選べる Minecraft Java版・Terraria・7 Days to Die ごとの料金、MOD/Modpack 対応、難易度・ゲームモード設定、接続方法をまとめています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+JP:wght@400;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-mark">ちょい鯖（ChoiSaba）</a>
+      <nav class="site-nav" aria-label="主要ナビゲーション">
+        <a href="index.html#pricing">料金体系</a>
+        <a href="games.html" aria-current="page">対応ゲーム詳細</a>
+        <a href="terms.html">利用規約</a>
+        <a href="tokushoho.html">特商法表記</a>
+      </nav>
+      <a href="refund.html" class="header-cta">返金・解約案内</a>
+    </div>
+  </header>
+
+  <section class="doc-hero">
+    <div class="container-prose">
+      <p class="doc-breadcrumb">
+        <a href="index.html">トップ</a>
+        <span aria-hidden="true">/</span>
+        <span>対応ゲーム別仕様・設定ガイド</span>
+      </p>
+      <h1>対応ゲーム別仕様・設定ガイド</h1>
+      <p class="doc-meta">
+        <span><span class="inline-code">/game</span> で切り替え可能なタイトルごとの機能・設定・接続手順</span>
+      </p>
+    </div>
+  </section>
+
+  <main class="doc-main">
+    <div class="container-prose">
+      <div class="doc-surface">
+        <p style="margin-top: 0; color: var(--ink-secondary);">
+          ちょい鯖では、1つのグループで <strong>Minecraft Java版</strong>・<strong>Terraria（PC版）</strong>・<strong>7 Days to Die</strong> を <span class="inline-code">/game</span> コマンドで切り替えて遊べます（サーバー停止中のみ変更可）。ゲームごとに利用できる Discord 設定項目や接続方法が異なるため、このページで整理しています。
+        </p>
+
+        <article class="doc-article">
+          <h2>対応コマンド・機能 早見表</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>機能 / コマンド</th>
+                  <th><span class="game-badge game-badge--minecraft">Minecraft Java版</span></th>
+                  <th><span class="game-badge game-badge--terraria">Terraria（PC版）</span></th>
+                  <th><span class="game-badge game-badge--7dtd">7 Days to Die</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>稼働料金（税込）</strong></td>
+                  <td>20円/時間（標準）<br>35円/時間（MOD時）</td>
+                  <td>20円 / 時間</td>
+                  <td>35円 / 時間</td>
+                </tr>
+                <tr>
+                  <td><strong>接続ポート</strong></td>
+                  <td>TCP <span class="inline-code">25565</span></td>
+                  <td>TCP <span class="inline-code">7777</span></td>
+                  <td>TCP <span class="inline-code">26900</span><br>UDP <span class="inline-code">26900-26903</span></td>
+                </tr>
+                <tr>
+                  <td><strong><span class="inline-code">/settings</span> 難易度・モード・PvP・Seed</strong></td>
+                  <td>対応</td>
+                  <td>非対応（ゲーム標準）</td>
+                  <td>非対応（ゲーム標準）</td>
+                </tr>
+                <tr>
+                  <td><strong><span class="inline-code">/settings allow_member_start</span></strong></td>
+                  <td>対応</td>
+                  <td>対応</td>
+                  <td>対応</td>
+                </tr>
+                <tr>
+                  <td><strong><span class="inline-code">/invite</span>（メンバー追加）</strong></td>
+                  <td>対応（ホワイトリスト連動）</td>
+                  <td>対応（起動許可メンバー管理）</td>
+                  <td>対応（起動許可メンバー管理）</td>
+                </tr>
+                <tr>
+                  <td><strong><span class="inline-code">/op</span>（管理者権限付与）</strong></td>
+                  <td>対応</td>
+                  <td>非対応</td>
+                  <td>非対応</td>
+                </tr>
+                <tr>
+                  <td><strong><span class="inline-code">/modpack</span>・<span class="inline-code">/mod</span></strong></td>
+                  <td>対応</td>
+                  <td>非対応</td>
+                  <td>非対応</td>
+                </tr>
+                <tr>
+                  <td><strong>ワールド保存・復元・<span class="inline-code">/backup</span></strong></td>
+                  <td>対応</td>
+                  <td>対応</td>
+                  <td>対応</td>
+                </tr>
+                <tr>
+                  <td><strong>無人15分 自動停止</strong></td>
+                  <td>対応</td>
+                  <td>対応</td>
+                  <td>対応</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article id="minecraft" class="doc-article">
+          <h2><span class="game-badge game-badge--minecraft">Minecraft</span> 1. Minecraft Java版（<span class="inline-code">/game game:Minecraft Java版</span>）</h2>
+          <ul>
+            <li><strong>料金・プラン：</strong>通常（バニラ / PaperMC）は <strong>20円 / 時間</strong>、MOD・Modpack 導入時は高メモリ構成の <strong>35円 / 時間</strong> が自動適用されます。</li>
+            <li><strong>サーバー方式と MOD 用語：</strong>
+              <ul>
+                <li><strong>バニラ：</strong>公式そのままの標準 Minecraft です（MOD・プラグインなし）。</li>
+                <li><strong>PaperMC：</strong>バニラ互換で動作を軽量化・安定化したサーバーです。特に指定がなければ既定で PaperMC として起動します。</li>
+                <li><strong>Forge / Fabric / NeoForge：</strong>個別の MOD（追加アイテムや便利機能など）を動かすためのローダーです。<span class="inline-code">/mod add</span> で <span class="inline-code">.jar</span> / <span class="inline-code">.zip</span> ファイルを直接追加できます。</li>
+                <li><strong>Modpack：</strong>複数の MOD があらかじめ組み合わされた大型パックです。<span class="inline-code">/modpack</span> で Modrinth スラッグや CurseForge URL を指定して導入できます（例：<span class="inline-code">/modpack modpack:cobblemon loader:FABRIC version:1.20.4</span>）。</li>
+              </ul>
+            </li>
+            <li><strong>ゲーム設定（<span class="inline-code">/settings</span>）：</strong>サーバー停止中に変更し、次回 <span class="inline-code">/start</span> から反映されます。
+              <ul>
+                <li><span class="inline-code">difficulty</span>（難易度・初期値: <span class="inline-code">normal</span>）：
+                  <ul>
+                    <li><span class="inline-code">peaceful</span>（ピースフル）：敵対モブが出現せず、空腹にならず体力が自動回復します（建築・まったり探索向け）。</li>
+                    <li><span class="inline-code">easy</span>（イージー）：敵は出現しますが被ダメージが少なく、空腹や毒で体力が 0 になりません。</li>
+                    <li><span class="inline-code">normal</span>（ノーマル）：標準的な難易度です。空腹で体力がハート半分まで減ります。</li>
+                    <li><span class="inline-code">hard</span>（ハード）：敵の攻撃力が高く、空腹で倒れる可能性があり、ゾンビが木のドアを破壊します。</li>
+                  </ul>
+                </li>
+                <li><span class="inline-code">gamemode</span>（ゲームモード・初期値: <span class="inline-code">survival</span>）：
+                  <ul>
+                    <li><span class="inline-code">survival</span>（サバイバル）：素材を集めてクラフトし、体力や空腹を管理しながら冒険する通常モードです。</li>
+                    <li><span class="inline-code">creative</span>（クリエイティブ）：すべてのブロック・アイテムが使い放題で、空を飛びながら無敵で自由に建築できます。</li>
+                    <li><span class="inline-code">adventure</span>（アドベンチャー）：配布ワールドや謎解き向けで、対応する道具なしではブロックを壊せないモードです。</li>
+                  </ul>
+                </li>
+                <li><span class="inline-code">pvp</span>（プレイヤー間の対人攻撃・初期値: <span class="inline-code">True</span>）：<span class="inline-code">True</span> で味方・他プレイヤーへの攻撃が有効、<span class="inline-code">False</span> で誤爆ダメージを防ぎます。</li>
+                <li><span class="inline-code">seed</span>（ワールドシード値）：新規ワールド作成時の地形を決める数値・文字列です（初回起動前に指定します）。</li>
+                <li><span class="inline-code">allow_member_start</span>（招待メンバーの起動・停止許可・初期値: <span class="inline-code">True</span>）：<span class="inline-code">True</span> にすると <span class="inline-code">/invite</span> したメンバーも <span class="inline-code">/start</span>・<span class="inline-code">/stop</span> を実行できます。<span class="inline-code">False</span> にすると代表者のみ操作可能になります。</li>
+              </ul>
+            </li>
+            <li><strong>ホワイトリスト・OP：</strong>ホワイトリストが常に有効になっており、<span class="inline-code">/invite</span> で登録した MCID のプレイヤーだけが参加できます。代表者は <span class="inline-code">/op mcid:プレイヤーID</span> で管理者権限を付与できます。</li>
+            <li><strong>接続方法：</strong>Minecraft Java版を起動 →「マルチプレイ」→「ダイレクト接続」または「サーバーを追加」に、<span class="inline-code">/start</span> で通知された <span class="inline-code">IPアドレス:25565</span> を入力して参加します。</li>
+          </ul>
+        </article>
+
+        <article id="terraria" class="doc-article">
+          <h2><span class="game-badge game-badge--terraria">Terraria</span> 2. Terraria（PC版）（<span class="inline-code">/game game:Terraria</span>）</h2>
+          <ul>
+            <li><strong>料金・構成：</strong><strong>20円 / 時間</strong>（標準スペック）。PC版最新（<span class="inline-code">1.4.6.2</span> 等）の標準サーバー（MODなし）として起動します。</li>
+            <li><strong>ワールド仕様：</strong>初回起動時に Medium サイズ（<span class="inline-code">-autocreate 2</span>）のワールドが自動生成され、停止時や10分ごとのスナップショットでクラウド保存されます。</li>
+            <li><strong>対応設定：</strong><span class="inline-code">/settings allow_member_start</span>（招待メンバーによる起動・停止許可）のみ適用されます。難易度・シード値・MOD・ホワイトリスト・<span class="inline-code">/op</span> は非対応です（<span class="inline-code">/invite</span> 実行時の <span class="inline-code">mcid</span> 欄には任意の識別名を入力してください）。</li>
+            <li><strong>接続方法：</strong>Terraria を起動 →「マルチプレイヤー」→「IPで参加」→ キャラクター選択 → 通知された <strong>IPアドレス</strong> とポート <strong><span class="inline-code">7777</span></strong> を入力して参加します（パスワードは空欄で接続できます）。</li>
+          </ul>
+        </article>
+
+        <article id="7dtd" class="doc-article">
+          <h2><span class="game-badge game-badge--7dtd">7DTD</span> 3. 7 Days to Die（<span class="inline-code">/game game:7 Days to Die</span>）</h2>
+          <ul>
+            <li><strong>料金・構成：</strong><strong>35円 / 時間</strong>（高メモリ構成）。専用サーバー（標準設定・Navezgane）として起動します。</li>
+            <li><strong>起動時間について：</strong>初回起動時はワールドの初期生成のため起動完了（Ready 通知）まで 2分前後かかる場合があります。2回目以降は保存ワールドを読み込むため高速に起動します。</li>
+            <li><strong>対応設定：</strong><span class="inline-code">/settings allow_member_start</span>（招待メンバーによる起動・停止許可）のみ適用されます。難易度・ゲームモード・MOD・ホワイトリスト・<span class="inline-code">/op</span> は非対応です（<span class="inline-code">/invite</span> 実行時の <span class="inline-code">mcid</span> 欄には任意の識別名を入力してください）。</li>
+            <li><strong>接続方法：</strong>7 Days to Die を起動 →「ゲームに参加」→「IPに接続」→ 通知された <strong>IPアドレス</strong> とポート <strong><span class="inline-code">26900</span></strong> を入力して参加します。</li>
+          </ul>
+        </article>
+
+        <div class="eula-box" role="note">
+          <p class="eula-en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+          <p class="eula-ja">本サービスは Mojang Studios / Microsoft、Re-Logic、The Fun Pimps 等、各ゲーム開発元の公式製品・公式サービスではありません。</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <strong style="color: var(--ink);">ちょい鯖（ChoiSaba）</strong>
+        <nav class="footer-links" aria-label="フッターナビゲーション">
+          <a href="index.html">トップ</a>
+          <a href="games.html">対応ゲーム詳細</a>
+          <a href="terms.html">利用規約</a>
+          <a href="tokushoho.html">特定商取引法に基づく表記</a>
+          <a href="privacy.html">プライバシーポリシー</a>
+          <a href="refund.html">返金・解約ポリシー</a>
+        </nav>
+      </div>
+      <p class="footer-disclaimer">
+        NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.<br>
+        &copy; ちょい鯖（ChoiSaba）運営事務局
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

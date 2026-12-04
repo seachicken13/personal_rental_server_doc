@@ -918,3 +918,204 @@ tr.row-7dtd {
 tr.row-7dtd td:first-child {
   border-left: 4px solid #ea580c;
 }
+
+/* ===== Discord Command Demo ===== */
+.dc-demo-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  margin: 40px 0 48px;
+}
+
+.dc-demo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dc-demo-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  letter-spacing: 0.03em;
+  padding-left: 2px;
+}
+
+.dc-window {
+  background: #313338;
+  border-radius: 10px;
+  overflow: hidden;
+  font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
+  font-size: 13px;
+  color: #dbdee1;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.18);
+  display: flex;
+  flex-direction: column;
+}
+
+.dc-titlebar {
+  background: #2b2d31;
+  padding: 8px 12px;
+  border-bottom: 1px solid #1e1f22;
+}
+
+.dc-channel-name {
+  font-weight: 600;
+  font-size: 13px;
+  color: #f2f3f5;
+}
+
+.dc-channel-name::before {
+  content: "# ";
+  color: #80848e;
+}
+
+.dc-messages {
+  padding: 12px 10px 8px;
+  flex: 1;
+  min-height: 90px;
+}
+
+.dc-msg {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.dc-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #5865f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.dc-msg-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.dc-username {
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  margin-right: 4px;
+}
+
+.dc-badge {
+  font-size: 9.5px;
+  font-weight: 600;
+  background: #5865f2;
+  color: #fff;
+  border-radius: 3px;
+  padding: 1px 4px;
+  vertical-align: middle;
+  position: relative;
+  top: -1px;
+}
+
+.dc-msg-body p {
+  margin: 3px 0 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #dbdee1;
+}
+
+.dc-msg-body code {
+  background: #2b2d31;
+  border-radius: 3px;
+  padding: 1px 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: #dbdee1;
+}
+
+.dc-input-wrap {
+  position: relative;
+  padding: 0 10px 10px;
+}
+
+.dc-cmd-popup {
+  background: #2b2d31;
+  border: 1px solid #1e1f22;
+  border-radius: 6px 6px 0 0;
+  padding: 4px 0;
+  margin-bottom: -1px;
+}
+
+.dc-cmd-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.dc-cmd-row--active {
+  background: rgba(88, 101, 242, 0.25);
+  border-radius: 3px;
+}
+
+.dc-cmd-name {
+  font-weight: 700;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.dc-cmd-desc {
+  color: #b5bac1;
+  font-size: 11.5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dc-input-bar {
+  background: #383a40;
+  border-radius: 0 0 6px 6px;
+  padding: 7px 12px;
+  font-size: 13px;
+  color: #dbdee1;
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.dc-slash {
+  color: #5865f2;
+  font-weight: 700;
+}
+
+.dc-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 14px;
+  background: #dbdee1;
+  margin-left: 1px;
+  border-radius: 1px;
+  animation: blink 1s step-end infinite;
+  vertical-align: middle;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+@media (max-width: 640px) {
+  .dc-demo-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .dc-demo-row {
+    grid-template-columns: 1fr;
+  }
+}

@@ -232,6 +232,116 @@
           </p>
         </div>
 
+        <!-- Discord コマンド操作イメージ -->
+        <div class="dc-demo-row">
+
+          <!-- Step 1: /create -->
+          <div class="dc-demo-card">
+            <div class="dc-demo-label">① グループを作成する</div>
+            <div class="dc-window">
+              <div class="dc-titlebar"><span class="dc-channel-name"># ちょい鯖</span></div>
+              <div class="dc-messages">
+                <div class="dc-msg dc-msg--bot">
+                  <div class="dc-avatar">🤖</div>
+                  <div class="dc-msg-body">
+                    <span class="dc-username">Personal Rental Server</span><span class="dc-badge">アプリ</span>
+                    <p>✅ グループ <code>grp_xxxx</code> を作成しました。<br>🎁 初回お試し残高 <strong>100円分</strong>（7日間有効）を付与しました。</p>
+                  </div>
+                </div>
+              </div>
+              <div class="dc-input-wrap">
+                <div class="dc-cmd-popup">
+                  <div class="dc-cmd-row dc-cmd-row--active">
+                    <span class="dc-cmd-name">/create</span>
+                    <span class="dc-cmd-desc">グループを作成する</span>
+                  </div>
+                </div>
+                <div class="dc-input-bar"><span class="dc-slash">/</span>create<span class="dc-cursor">▌</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2: /charge -->
+          <div class="dc-demo-card">
+            <div class="dc-demo-label">② 残高をチャージする</div>
+            <div class="dc-window">
+              <div class="dc-titlebar"><span class="dc-channel-name"># ちょい鯖</span></div>
+              <div class="dc-messages">
+                <div class="dc-msg dc-msg--bot">
+                  <div class="dc-avatar">🤖</div>
+                  <div class="dc-msg-body">
+                    <span class="dc-username">Personal Rental Server</span><span class="dc-badge">アプリ</span>
+                    <p>💳 Stripe Checkout URL を発行しました（本人のみ表示）。<br>決済完了後、残高へ即時反映されます。</p>
+                  </div>
+                </div>
+              </div>
+              <div class="dc-input-wrap">
+                <div class="dc-cmd-popup">
+                  <div class="dc-cmd-row dc-cmd-row--active">
+                    <span class="dc-cmd-name">/charge</span>
+                    <span class="dc-cmd-desc">残高チャージURLを発行</span>
+                  </div>
+                </div>
+                <div class="dc-input-bar"><span class="dc-slash">/</span>charge amount: <strong>500</strong><span class="dc-cursor">▌</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3: /start -->
+          <div class="dc-demo-card">
+            <div class="dc-demo-label">③ サーバーを起動する</div>
+            <div class="dc-window">
+              <div class="dc-titlebar"><span class="dc-channel-name"># ちょい鯖</span></div>
+              <div class="dc-messages">
+                <div class="dc-msg dc-msg--bot">
+                  <div class="dc-avatar">🤖</div>
+                  <div class="dc-msg-body">
+                    <span class="dc-username">Personal Rental Server</span><span class="dc-badge">アプリ</span>
+                    <p>🟢 サーバーが起動しました！<br>接続先: <code>34.xxx.xxx.xxx:25565</code><br>この時点から課金を開始します。</p>
+                  </div>
+                </div>
+              </div>
+              <div class="dc-input-wrap">
+                <div class="dc-cmd-popup">
+                  <div class="dc-cmd-row dc-cmd-row--active">
+                    <span class="dc-cmd-name">/start</span>
+                    <span class="dc-cmd-desc">ゲームサーバーを起動する</span>
+                  </div>
+                </div>
+                <div class="dc-input-bar"><span class="dc-slash">/</span>start<span class="dc-cursor">▌</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 4: /stop -->
+          <div class="dc-demo-card">
+            <div class="dc-demo-label">④ 終わったら停止する</div>
+            <div class="dc-window">
+              <div class="dc-titlebar"><span class="dc-channel-name"># ちょい鯖</span></div>
+              <div class="dc-messages">
+                <div class="dc-msg dc-msg--bot">
+                  <div class="dc-avatar">🤖</div>
+                  <div class="dc-msg-body">
+                    <span class="dc-username">Personal Rental Server</span><span class="dc-badge">アプリ</span>
+                    <p>⏹️ ワールドを保存してサーバーを停止しました。<br>停止中の稼働料は <strong>0円</strong> です。</p>
+                  </div>
+                </div>
+              </div>
+              <div class="dc-input-wrap">
+                <div class="dc-cmd-popup">
+                  <div class="dc-cmd-row dc-cmd-row--active">
+                    <span class="dc-cmd-name">/stop</span>
+                    <span class="dc-cmd-desc">サーバーを停止・保存する</span>
+                  </div>
+                </div>
+                <div class="dc-input-bar"><span class="dc-slash">/</span>stop<span class="dc-cursor">▌</span></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <!-- /Discord コマンド操作イメージ -->
+
         <div class="table-wrap">
           <table>
             <thead>

@@ -62,7 +62,7 @@
                   <span class="workflow-step">02</span>
                   <div>
                     <span class="workflow-cmd">/charge ・ /slots ・ /invite</span>
-                    <p class="workflow-desc">代表者が Stripe Checkout で残高チャージ（1,000円〜）とメンバー登録枠を購入し、ホワイトリストへ仲間を登録します。</p>
+                    <p class="workflow-desc">代表者が Stripe Checkout で残高チャージ（300円〜）とメンバー登録枠を購入し、ホワイトリストへ仲間を登録します。</p>
                   </div>
                 </li>
                 <li class="workflow-item">
@@ -152,7 +152,7 @@
               </tr>
               <tr>
                 <td><strong>プリペイドチャージ（Stripe Checkout）</strong></td>
-                <td class="price-cell">1,000円〜</td>
+                <td class="price-cell">300円〜</td>
                 <td>クレジットカード・Apple Pay・Google Pay 対応。有効期限は最終チャージ日から 180日間。</td>
               </tr>
               <tr>
@@ -162,8 +162,8 @@
               </tr>
               <tr>
                 <td><strong>初回チャージ増量ボーナス</strong></td>
-                <td class="price-cell">＋200円分 付与</td>
-                <td>初回 1,000円以上の決済完了時に自動付与。有効期限は購入残高と同一（最終チャージ日から 180日間・返金対象外）。</td>
+                <td class="price-cell">最大＋200円分</td>
+                <td>初回チャージのみ: 500円以上で＋100円、1,000円以上で＋200円を自動付与。有効期限は購入残高と同一（最終チャージ日から 180日間・返金対象外）。</td>
               </tr>
             </tbody>
           </table>
@@ -253,9 +253,9 @@
                 <td>遊ぶゲームを <strong>Minecraft Java版</strong> / <strong>7 Days to Die</strong> / <strong>Terraria</strong> から選択・切り替えます。サーバーが停止中（STOPPED）のときのみ変更できます。</td>
               </tr>
               <tr>
-                <td><span class="inline-code">/charge</span><br><small>必須: <span class="inline-code">amount</span>（整数・1000以上）<br>例: <span class="inline-code">/charge amount:1000</span></small></td>
+                <td><span class="inline-code">/charge</span><br><small>必須: <span class="inline-code">amount</span>（整数・300以上）<br>例: <span class="inline-code">/charge amount:500</span></small></td>
                 <td>代表者<br><small><strong>本人のみ表示</strong></small></td>
-                <td>チャージ金額（円単位・1,000円〜）を指定して、Stripe Checkout の決済URLを発行します。決済完了後に残高へ即時反映されます。</td>
+                <td>チャージ金額（円単位・300円〜）を指定して、Stripe Checkout の決済URLを発行します。決済完了後に残高へ即時反映されます。</td>
               </tr>
               <tr>
                 <td><span class="inline-code">/slots</span><br><small>必須: <span class="inline-code">slots</span>（整数・1以上）<br>例: <span class="inline-code">/slots slots:4</span></small></td>

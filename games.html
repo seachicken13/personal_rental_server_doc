@@ -85,7 +85,7 @@
                 </tr>
                 <tr>
                   <td><strong><span class="inline-code">/invite</span>（メンバー追加）</strong></td>
-                  <td>対応（ホワイトリスト連動）</td>
+                  <td>対応（起動許可メンバー管理）</td>
                   <td>対応（起動許可メンバー管理）</td>
                   <td>対応（起動許可メンバー管理）</td>
                 </tr>
@@ -152,7 +152,7 @@
                 <li><span class="inline-code">allow_member_start</span>（招待メンバーの起動・停止許可・初期値: <span class="inline-code">True</span>）：<span class="inline-code">True</span> にすると <span class="inline-code">/invite</span> したメンバーも <span class="inline-code">/start</span>・<span class="inline-code">/stop</span> を実行できます。<span class="inline-code">False</span> にすると代表者のみ操作可能になります。</li>
               </ul>
             </li>
-            <li><strong>ホワイトリスト・OP：</strong>ホワイトリストが常に有効になっており、<span class="inline-code">/invite</span> で登録した MCID のプレイヤーだけが参加できます。代表者は <span class="inline-code">/op mcid:プレイヤーID</span> で管理者権限を付与できます。</li>
+            <li><strong>OP権限：</strong>代表者は <span class="inline-code">/op キャラクター名:プレイヤー名</span> で管理者権限を付与できます。</li>
             <li><strong>接続方法：</strong>Minecraft Java版を起動 →「マルチプレイ」→「ダイレクト接続」または「サーバーを追加」に、<span class="inline-code">/start</span> で通知された <span class="inline-code">IPアドレス:25565</span> を入力して参加します。</li>
           </ul>
         </article>

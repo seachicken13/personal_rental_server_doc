@@ -78,7 +78,7 @@
               <tbody>
                 <tr>
                   <td><strong>Discord 関連情報</strong></td>
-                  <td>Discord ユーザーID、Discord サーバーID（Guild ID）、スラッシュコマンド実行履歴および入力パラメータ、サポート問い合わせ内容。</td>
+                  <td>Discord ユーザーID、Discord サーバーID（Guild ID）、スラッシュコマンド実行履歴および入力パラメータ。</td>
                 </tr>
                 <tr>
                   <td><strong>ゲーム関連識別子・設定</strong></td>
@@ -109,7 +109,7 @@
             <li>プリペイド残高の管理、稼働時間に応じた自動精算、メンバー登録枠の管理および <span class="inline-code">/history</span> による利用履歴表示</li>
             <li>Stripe を通じたチャージ決済およびグループ終了時・誤請求時の返金処理</li>
             <li>初回お試し残高の重複取得防止、利用規約違反・不正アクセス・異常稼働の検知と防止</li>
-            <li>Discord サポート窓口および AIサポート（参照専用診断）による問い合わせ対応・障害調査</li>
+            <li>Discord サポート窓口による問い合わせ対応・障害調査</li>
             <li>日次運営集計によるサービス品質の維持・改善および法令上の会計・税務記録の保存</li>
           </ol>
         </article>
@@ -123,7 +123,6 @@
             <li><strong>Google Cloud（Google LLC）：</strong>Cloud Run、Cloud Firestore、Cloud Storage、Compute Engine（主に東京リージョン <span class="inline-code">asia-northeast1</span> にてワールドデータ・台帳・仮想マシンを処理・保管します）。</li>
             <li><strong>Stripe, Inc.：</strong>プリペイド残高のクレジットカード等決済処理および返金処理。</li>
             <li><strong>Discord, Inc.：</strong>スラッシュコマンド（Interactions）の送受信およびサーバー起動・停止等の通知配信。</li>
-            <li><strong>Google LLC（Gemini API）：</strong><span class="inline-code">/support</span> およびサポートチャンネルにおける自動診断・回答生成、ならびに運営向け日次要約の生成。なお、AIサポートは質問者本人の <span class="inline-code">discord_id</span> に紐づくグループの参照情報（残高・稼働状態・直近履歴）のみを参照し、残高変更や他者データ参照は行いません。</li>
           </ul>
         </article>
 
@@ -156,7 +155,7 @@
             <li>Discord Interactions の Ed25519 署名検証、Stripe Webhook の HMAC 署名検証、および内部管理エンドポイントのトークン／OIDC 認証</li>
             <li>ゲームサーバー管理用 RCON ポート（25575）のインターネット非公開化および Sidecar 経由のローカル制御</li>
             <li>ワールド・MOD ダウンロード用の一時署名付きURL（有効期限付き）の発行および、チャット画面上での機密応答の本人のみ表示（Ephemeral）</li>
-            <li>AIサポートへの参照専用（Read-Only）権限分離および、すべての残高変動に対する監査可能な台帳記録</li>
+            <li>すべての残高変動に対する監査可能な台帳記録</li>
           </ul>
         </article>
 

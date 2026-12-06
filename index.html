@@ -70,7 +70,7 @@
                   <span class="workflow-step">02</span>
                   <div>
                     <span class="workflow-cmd">/charge ・ /slots ・ /invite</span>
-                    <p class="workflow-desc">代表者が Stripe Checkout で残高チャージ（300円〜）とメンバー登録枠を購入し、仲間を招待します。条件を満たす先着20グループは初めてメンバーを招待したタイミングで初回お試し残高100円分（7日間・稼働料専用）が付与されます。</p>
+                    <p class="workflow-desc">代表者が Stripe Checkout で残高チャージ（300円〜）後、<strong>代表者自身を含む</strong>人数分のメンバー登録枠を購入（100円/人・30日）し、仲間を招待します。条件を満たす先着20グループは初めてメンバーを招待したタイミングで初回お試し残高100円分（7日間・稼働料専用）が付与されます。</p>
                   </div>
                 </li>
                 <li class="workflow-item">
@@ -407,9 +407,9 @@
                 <td>チャージ金額（円単位・300円〜）を指定して、Stripe Checkout の決済URLを発行します。決済完了後に残高へ即時反映されます。</td>
               </tr>
               <tr>
-                <td><span class="inline-code">/slots</span><br><small>必須: <span class="inline-code">slots</span>（整数・1以上）<br>例: <span class="inline-code">/slots slots:4</span></small></td>
+                <td><span class="inline-code">/slots</span><br><small>必須: <span class="inline-code">slots</span>（整数・1以上）<br>例: <span class="inline-code">/slots slots:4</span>（4人で遊ぶ場合）</small></td>
                 <td>代表者<br><small>チャンネル全員</small></td>
-                <td>グループのメンバー登録枠（最大参加人数）を <strong>100円/人（30日間）</strong> で購入・延長します。先にこのコマンドで人数分の枠を確保してから <span class="inline-code">/invite</span> でメンバーを追加します。</td>
+                <td>グループの最大参加人数を <strong>100円/人（30日間）</strong> で購入・延長します。<strong>代表者自身を含む</strong>合計人数を指定してください。サーバーを起動するには最低1枠（代表者分）が必要です。有効期間中に人数を増やす場合は追加枠分の差額のみ課金されます。</td>
               </tr>
               <tr>
                 <td><span class="inline-code">/invite</span><br><small>必須: <span class="inline-code">user</span>（@メンション）<br>例: <span class="inline-code">/invite user:@太郎</span></small></td>

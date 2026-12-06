@@ -407,9 +407,9 @@
                 <td>チャージ金額（円単位・300円〜）を指定して、Stripe Checkout の決済URLを発行します。決済完了後に残高へ即時反映されます。</td>
               </tr>
               <tr>
-                <td><span class="inline-code">/slots</span><br><small>必須: <span class="inline-code">slots</span>（整数・1以上）<br>例: <span class="inline-code">/slots slots:4</span>（4人で遊ぶ場合）</small></td>
+                <td><span class="inline-code">/slots</span><br><small>必須: <span class="inline-code">slots</span>（整数・1以上）<br>例（初回・4人）: <span class="inline-code">/slots slots:4</span><br>例（3人→5人に増枠）: <span class="inline-code">/slots slots:5</span></small></td>
                 <td>代表者<br><small>チャンネル全員</small></td>
-                <td>グループの最大参加人数を <strong>100円/人（30日間）</strong> で購入・延長します。<strong>代表者自身を含む</strong>合計人数を指定してください。サーバーを起動するには最低1枠（代表者分）が必要です。有効期間中に人数を増やす場合は追加枠分の差額のみ課金されます。</td>
+                <td>グループの最大参加人数を <strong>100円/人（30日間）</strong> で購入・延長します。<strong>代表者自身を含む</strong>合計人数を指定してください（例：4人で遊ぶなら <span class="inline-code">/slots slots:4</span> で400円）。有効期間中に人数を増やしたいときは新しい合計人数を指定するだけで、<strong>追加分の差額のみ</strong>課金されます（例：3人枠→5人枠は差額200円）。</td>
               </tr>
               <tr>
                 <td><span class="inline-code">/invite</span><br><small>必須: <span class="inline-code">user</span>（@メンション）<br>例: <span class="inline-code">/invite user:@太郎</span></small></td>

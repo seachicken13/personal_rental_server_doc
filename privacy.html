@@ -83,15 +83,15 @@
                 </tr>
                 <tr>
                   <td><strong>ゲーム関連識別子・設定</strong></td>
-                  <td>OP 権限付与のために登録されたプレイヤーID（Minecraft Java版 MCID 等）、ゲームサーバー設定（難易度・ゲームモード・シード値・導入 MOD 情報等）。</td>
+                  <td>OP 権限付与のために登録されたプレイヤーID（Minecraft Java版 MCID 等）、ゲームサーバー設定（難易度・ゲームモード・シード値・導入 Modpack 情報等）。</td>
                 </tr>
                 <tr>
                   <td><strong>決済・台帳関連情報</strong></td>
                   <td>Stripe Checkout Session ID、PaymentIntent ID、チャージ金額、返金ID・返金額、稼働時間に基づく利用履歴（台帳データ）。<br><span style="font-size: 0.85rem; color: var(--ink-muted);">※クレジットカード番号・有効期限・セキュリティコード等のカード決済情報は Stripe, Inc. が直接処理し、本サービスのサーバーでは一切取得・保持しません。</span></td>
                 </tr>
                 <tr>
-                  <td><strong>ワールド・MODデータ</strong></td>
-                  <td>ゲームサーバーのワールドセーブデータ、10分間隔スナップショット、利用者がアップロードした個別 MOD ファイル（<span class="inline-code">.jar</span> / <span class="inline-code">.zip</span>）。</td>
+                  <td><strong>ワールドデータ</strong></td>
+                  <td>ゲームサーバーのワールドセーブデータおよび 10分間隔スナップショット。</td>
                 </tr>
                 <tr>
                   <td><strong>運用・セキュリティログ</strong></td>
@@ -122,6 +122,7 @@
           </p>
           <ul>
             <li><strong>Google Cloud（Google LLC）：</strong>Cloud Run、Cloud Firestore、Cloud Storage、Compute Engine（主に東京リージョン <span class="inline-code">asia-northeast1</span> にてワールドデータ・台帳・仮想マシンを処理・保管します）。</li>
+            <li><strong>Google AI / Gemini API（Google LLC）：</strong>サポート問い合わせの自動一次回答および日次運営レポートの要約生成。</li>
             <li><strong>Stripe, Inc.：</strong>プリペイド残高のクレジットカード等決済処理および返金処理。</li>
             <li><strong>Discord, Inc.：</strong>スラッシュコマンド（Interactions）の送受信およびサーバー起動・停止等の通知配信。</li>
           </ul>
@@ -141,9 +142,9 @@
         <article id="p5" class="doc-article">
           <h2>5. データの保管期間・削除および匿名化</h2>
           <ol>
-            <li><strong>グループ稼働・継続中：</strong>ワールドデータ、スナップショット、MODファイルおよびグループ設定を安全に保管します。</li>
-            <li><strong>グループ終了（<span class="inline-code">/delete</span>）後 30日間：</strong>利用者がデータを手元へ退避できるよう、最新ワールドおよび導入済み MOD をダウンロード可能な状態で保管します（終了確定時に 7日間有効なダウンロードリンクを発行します）。</li>
-            <li><strong>終了確定から 30日経過後：</strong>日次自動削除バッチにより、Cloud Storage 上の最新ワールド・スナップショット・MODファイルをすべて削除します。また、グループデータ内の Discord ID、Guild ID、MCID 等の識別情報を削除または匿名化します。</li>
+            <li><strong>グループ稼働・継続中：</strong>ワールドデータ、スナップショットおよびグループ設定を安全に保管します。</li>
+            <li><strong>グループ終了（<span class="inline-code">/delete</span>）後 30日間：</strong>利用者がデータを手元へ退避できるよう、最新ワールドをダウンロード可能な状態で保管します（終了確定時に 7日間有効なダウンロードリンクを発行するほか、保管期間中は <span class="inline-code">/backup</span> で再取得できます）。</li>
+            <li><strong>終了確定から 30日経過後：</strong>日次自動削除バッチにより、Cloud Storage 上の最新ワールド・スナップショットをすべて削除します。また、グループデータ内の Discord ID、Guild ID、MCID 等の識別情報を削除または匿名化します。</li>
             <li><strong>法定保存記録の分離保管：</strong>決済、返金、会計・税務および紛争対応上必要な最小限の取引記録（金額、日時、Stripe決済ID・返金ID等）は、グループデータから分離した記録領域（<span class="inline-code">billing_records</span>）へ移し、法令上必要な保存期間（原則 7年間等）経過後に削除します。</li>
           </ol>
         </article>
@@ -155,7 +156,7 @@
             <li>すべての API 通信・Webhook 通信・バックアップ転送における HTTPS（TLS）暗号化</li>
             <li>Discord Interactions の Ed25519 署名検証、Stripe Webhook の HMAC 署名検証、および内部管理エンドポイントのトークン／OIDC 認証</li>
             <li>ゲームサーバー管理用 RCON ポート（25575）のインターネット非公開化および Sidecar 経由のローカル制御</li>
-            <li>ワールド・MOD ダウンロード用の一時署名付きURL（有効期限付き）の発行および、チャット画面上での機密応答の本人のみ表示（Ephemeral）</li>
+            <li>ワールドデータダウンロード用の一時署名付きURL（有効期限付き）の発行および、チャット画面上での機密応答の本人のみ表示（Ephemeral）</li>
             <li>すべての残高変動に対する監査可能な台帳記録</li>
           </ul>
         </article>
@@ -163,7 +164,7 @@
         <article id="p7" class="doc-article">
           <h2>7. 開示・訂正・削除等の請求方法</h2>
           <ul>
-            <li><strong>利用履歴・残高の確認：</strong>代表者は Discord 上で <span class="inline-code">/history</span> および <span class="inline-code">/status</span> を実行することで、いつでも本人のみ閲覧可能な形式で確認できます。</li>
+            <li><strong>利用履歴・残高の確認：</strong>代表者は Discord 上で <span class="inline-code">/history</span> を実行することで、いつでも本人のみ閲覧可能な形式で利用履歴を確認できます（グループの状態・残高概要は <span class="inline-code">/status</span> にてチャンネル内で確認できます）。</li>
             <li><strong>データの削除：</strong>代表者は <span class="inline-code">/delete</span> を実行することで、グループの終了および 30日後のデータ完全削除・匿名化を申請できます。</li>
             <li><strong>その他の法令に基づく請求：</strong>個人情報の開示、訂正、利用停止または削除をご希望の場合は、下記の窓口までご連絡ください。ご本人確認のうえ、法令に従い速やかに対応します。</li>
           </ul>

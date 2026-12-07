@@ -14,6 +14,7 @@
 | 特定商取引法に基づく表記 | https://toriumi13.github.io/personal_rental_server_doc/tokushoho.html |
 | 返金ポリシー | https://toriumi13.github.io/personal_rental_server_doc/refund.html |
 | 対応ゲーム一覧 | https://toriumi13.github.io/personal_rental_server_doc/games.html |
+| 免責事項 | https://toriumi13.github.io/personal_rental_server_doc/disclaimer.html |
 
 ## GitHub Pages 設定
 

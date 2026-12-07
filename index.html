@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ちょい鯖（ChoiSaba）— Discord完結・時間従量制ゲームサーバーホスティング</title>
-  <meta name="description" content="Discordで /start と打つだけ。停止中0円・無人15分で自動停止する代表者プリペイド式のMinecraft Java版レンタルサーバー。料金・利用規約・特定商取引法に基づく表記・返金ポリシーをご案内します。">
+  <meta name="description" content="Discordで /start と打つだけ。停止中0円・無人15分で自動停止する代表者プリペイド式のゲームサーバーホスティング（Minecraft Java版 / Terraria / 7 Days to Die対応）。料金・利用規約・特定商取引法に基づく表記・返金ポリシーをご案内します。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+JP:wght@400;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
@@ -168,7 +168,7 @@
               <tr class="row-minecraft">
                 <td><span class="game-badge game-badge--minecraft">Minecraft</span><strong>Minecraft Java版（Modpack）</strong></td>
                 <td class="price-cell">35円 / 時間</td>
-                <td>個別 MOD や大型 Modpack の利用時に自動適用（高メモリ構成・起動完了後から約0.58円/分）。</td>
+                <td>大型 Modpack（Cobblemon）の利用時に自動適用（高メモリ構成・起動完了後から約0.58円/分）。</td>
               </tr>
               <tr class="row-terraria">
                 <td><span class="game-badge game-badge--terraria">Terraria</span><strong>Terraria（PC版）</strong><br>標準サーバー</td>
@@ -249,7 +249,7 @@
       <div class="container">
         <div class="section-header">
           <p class="section-kicker">03. Discord コマンド一覧と使い方</p>
-          <h2>全16コマンドの引数・入力例・公開範囲</h2>
+          <h2>全15コマンドの引数・入力例・公開範囲</h2>
           <p class="section-intro">
             スラッシュコマンドの入力欄に表示される引数（必須／任意）と、実行時の公開範囲をまとめています。チャージURL・利用履歴・バックアップURL・グループ終了確認など機密性の高い応答は、実行者本人のみに表示（Ephemeral）されます。
           </p>
@@ -262,12 +262,12 @@
           <div class="dc-demo-card">
             <div class="dc-demo-label">① グループを作成する</div>
             <div class="dc-window">
-              <div class="dc-titlebar"><span class="dc-channel-name"># ちょい鯖</span></div>
+              <div class="dc-titlebar"><span class="dc-channel-name">ちょい鯖</span></div>
               <div class="dc-messages">
                 <div class="dc-msg dc-msg--bot">
                   <div class="dc-avatar">🤖</div>
                   <div class="dc-msg-body">
-                    <span class="dc-username">Personal Rental Server</span><span class="dc-badge">アプリ</span>
+                    <span class="dc-username">ちょい鯖 Bot</span><span class="dc-badge">アプリ</span>
                     <p>✅ グループ <code>grp_xxxx</code> を作成しました。<br>メンバーを <code>/invite</code> で招待すると、条件を満たす場合に初回お試し残高 <strong>100円分</strong>（先着20組・7日間有効）が付与されます。</p>
                   </div>
                 </div>
@@ -288,12 +288,12 @@
           <div class="dc-demo-card">
             <div class="dc-demo-label">② 残高をチャージする</div>
             <div class="dc-window">
-              <div class="dc-titlebar"><span class="dc-channel-name"># ちょい鯖</span></div>
+              <div class="dc-titlebar"><span class="dc-channel-name">ちょい鯖</span></div>
               <div class="dc-messages">
                 <div class="dc-msg dc-msg--bot">
                   <div class="dc-avatar">🤖</div>
                   <div class="dc-msg-body">
-                    <span class="dc-username">Personal Rental Server</span><span class="dc-badge">アプリ</span>
+                    <span class="dc-username">ちょい鯖 Bot</span><span class="dc-badge">アプリ</span>
                     <p>💳 Stripe Checkout URL を発行しました（本人のみ表示）。<br>決済完了後、残高へ即時反映されます。</p>
                   </div>
                 </div>
@@ -314,12 +314,12 @@
           <div class="dc-demo-card">
             <div class="dc-demo-label">③ 枠を確保してメンバーを招待</div>
             <div class="dc-window">
-              <div class="dc-titlebar"><span class="dc-channel-name"># ちょい鯖</span></div>
+              <div class="dc-titlebar"><span class="dc-channel-name">ちょい鯖</span></div>
               <div class="dc-messages">
                 <div class="dc-msg dc-msg--bot">
                   <div class="dc-avatar">🤖</div>
                   <div class="dc-msg-body">
-                    <span class="dc-username">Personal Rental Server</span><span class="dc-badge">アプリ</span>
+                    <span class="dc-username">ちょい鯖 Bot</span><span class="dc-badge">アプリ</span>
                     <p>🪪 メンバー枠を <strong>3人</strong> に更新しました。<br>次に <code>/invite</code> で仲間を追加してください。</p>
                   </div>
                 </div>
@@ -344,12 +344,12 @@
           <div class="dc-demo-card">
             <div class="dc-demo-label">④ サーバーを起動する</div>
             <div class="dc-window">
-              <div class="dc-titlebar"><span class="dc-channel-name"># ちょい鯖</span></div>
+              <div class="dc-titlebar"><span class="dc-channel-name">ちょい鯖</span></div>
               <div class="dc-messages">
                 <div class="dc-msg dc-msg--bot">
                   <div class="dc-avatar">🤖</div>
                   <div class="dc-msg-body">
-                    <span class="dc-username">Personal Rental Server</span><span class="dc-badge">アプリ</span>
+                    <span class="dc-username">ちょい鯖 Bot</span><span class="dc-badge">アプリ</span>
                     <p>🟢 サーバーが起動しました！<br>接続先: <code>34.xxx.xxx.xxx:25565</code><br>この時点から課金を開始します。</p>
                   </div>
                 </div>
@@ -382,7 +382,7 @@
               <tr>
                 <td><span class="inline-code">/create</span><br><small>引数なし</small></td>
                 <td>全員<br><small>チャンネル全員</small></td>
-                <td>このサーバー用の新規グループを作成します。その後 <span class="inline-code">/invite</span> で初めてメンバーを招待したタイミングで、条件を満たす先着20グループに初回お試し残高100円分（7日間有効・稼働料専用）が付与されます。</td>
+                <td>このサーバー用の新規グループを作成します。その後 <span class="inline-code">/charge</span>・<span class="inline-code">/slots</span>（2人枠以上）を購入し、<span class="inline-code">/invite</span> で初めてメンバーを招待したタイミングで、条件を満たす先着20グループに初回お試し残高100円分（7日間有効・稼働料専用）が付与されます。</td>
               </tr>
               <tr>
                 <td><span class="inline-code">/game</span><br><small>必須: <span class="inline-code">game</span>（選択肢から選択）<br>例: <span class="inline-code">/game game:Terraria</span></small></td>
@@ -437,12 +437,12 @@
               <tr>
                 <td><span class="inline-code">/backup</span><br><small>引数なし</small></td>
                 <td>代表者<br><small><strong>本人のみ表示</strong></small></td>
-                <td>現在 <span class="inline-code">/game</span> で選択中ゲームの最新ワールドデータ（<span class="inline-code">latest.tar.zst</span>）をダウンロードできる署名付きURLを発行します。</td>
+                <td>現在 <span class="inline-code">/game</span> で選択中ゲームの最新ワールドデータ（<span class="inline-code">latest.tar.zst</span>）をダウンロードできる署名付きURL（15分間有効）を発行します。</td>
               </tr>
               <tr>
                 <td><span class="inline-code">/resetworld</span><br><small>任意: <span class="inline-code">confirm</span>（True/False）<br>例: まず引数なしで <span class="inline-code">/resetworld</span> を実行</small></td>
                 <td>代表者<br><small><strong>本人のみ表示</strong></small></td>
-                <td>現在 <span class="inline-code">/game</span> で選択中ゲームのワールドデータ（<span class="inline-code">latest.tar.zst</span> およびスナップショット）のみを削除します。MOD・設定・残高・スロット（メンバー枠）は維持されます。Modpack を変更したい場合など、ワールドをリセットしたいときに使います。</td>
+                <td>現在 <span class="inline-code">/game</span> で選択中ゲームのワールドデータ（<span class="inline-code">latest.tar.zst</span> およびスナップショット）のみを削除します。Modpack設定・グループ設定・残高・スロット（メンバー枠）は維持されます。Modpack を変更したい場合など、ワールドをリセットしたいときに使います。</td>
               </tr>
               <tr>
                 <td><span class="inline-code">/history</span><br><small>任意: <span class="inline-code">limit</span>（1〜50・既定20）<br>例: <span class="inline-code">/history limit:10</span></small></td>

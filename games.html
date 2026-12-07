@@ -126,8 +126,7 @@
               <ul>
                 <li><strong>バニラ：</strong>公式そのままの標準 Minecraft です（MOD・プラグインなし）。</li>
                 <li><strong>PaperMC：</strong>バニラ互換で動作を軽量化・安定化したサーバーです。特に指定がなければ既定で PaperMC として起動します。</li>
-                <li><strong>Forge / Fabric / NeoForge：</strong>個別の MOD（追加アイテムや便利機能など）を動かすためのローダーです。大型 Modpack は <span class="inline-code">/modpack</span> でまとめて導入できます。</li>
-                <li><strong>Modpack：</strong>複数の MOD があらかじめ組み合わされた大型パックです。<span class="inline-code">/modpack</span> で Modrinth スラッグや CurseForge URL を指定して導入できます（例：<span class="inline-code">/modpack modpack:cobblemon loader:FABRIC version:1.20.4</span>）。</li>
+                <li><strong>Modpack：</strong>複数の MOD があらかじめ組み合わされた大型パックです。<span class="inline-code">/modpack</span> コマンドで導入できます。<a href="#modpack-howto">→ 導入手順はこちら</a></li>
               </ul>
             </li>
             <li><strong>ゲーム設定（<span class="inline-code">/settings</span>）：</strong>サーバー停止中に変更し、次回 <span class="inline-code">/start</span> から反映されます。
@@ -155,6 +154,31 @@
             <li><strong>OP権限：</strong>代表者は <span class="inline-code">/op キャラクター名:プレイヤー名</span> で管理者権限を付与できます。</li>
             <li><strong>接続方法：</strong>Minecraft Java版を起動 →「マルチプレイ」→「ダイレクト接続」または「サーバーを追加」に、<span class="inline-code">/start</span> で通知された <span class="inline-code">IPアドレス:25565</span> を入力して参加します。</li>
           </ul>
+
+          <section id="modpack-howto" style="margin-top: 1.5rem; padding: 1rem 1.25rem; background: var(--surface-raised, #f8f9fa); border-left: 4px solid var(--accent, #4caf50); border-radius: 0 6px 6px 0;">
+            <h3 style="margin: 0 0 0.75rem;">Modpack の導入手順（<span class="inline-code">/modpack</span>）</h3>
+            <p style="margin: 0 0 0.75rem;">Modpack とは、複数の MOD をまとめてパックにしたものです。入れたい Modpack を配布サイトで探して、その識別子（スラッグ）か URL をコマンドに貼るだけで導入できます。</p>
+
+            <p><strong>Modrinth から導入する場合（おすすめ）</strong></p>
+            <ol style="margin: 0 0 1rem; padding-left: 1.5rem;">
+              <li><a href="https://modrinth.com/modpacks" target="_blank" rel="noopener">modrinth.com/modpacks</a> で入れたい Modpack を探す</li>
+              <li>Modpack のページを開き、URL の末尾にある英数字の部分（スラッグ）をコピーする<br>
+                例：<span class="inline-code">https://modrinth.com/modpack/<strong>cobblemon</strong></span> → スラッグは <span class="inline-code">cobblemon</span></li>
+              <li>Discord で <span class="inline-code">/modpack modpack:cobblemon</span> と入力して実行</li>
+              <li><span class="inline-code">/start</span> でサーバーを起動すると Modpack が自動インストールされます</li>
+            </ol>
+
+            <p><strong>CurseForge から導入する場合</strong></p>
+            <ol style="margin: 0 0 0.5rem; padding-left: 1.5rem;">
+              <li><a href="https://www.curseforge.com/minecraft/modpacks" target="_blank" rel="noopener">curseforge.com</a> で入れたい Modpack を探す</li>
+              <li>Modpack のページの URL をそのままコピーする<br>
+                例：<span class="inline-code">https://www.curseforge.com/minecraft/modpacks/all-the-mods-9</span></li>
+              <li>Discord で <span class="inline-code">/modpack modpack:（貼り付けた URL）</span> と入力して実行</li>
+              <li><span class="inline-code">/start</span> でサーバーを起動すると Modpack が自動インストールされます</li>
+            </ol>
+
+            <p style="margin: 0.75rem 0 0; font-size: 0.9em; color: var(--text-muted, #666);">※ Modpack が対応するローダー（Fabric・Forge など）やバージョンは自動で適用されます。ユーザー側での指定は不要です。<br>※ Modpack 導入後はプランが <strong>35円 / 時間</strong>（高メモリ構成）に自動切替されます。</p>
+          </section>
         </article>
 
         <article id="terraria" class="doc-article">

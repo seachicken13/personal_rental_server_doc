@@ -17,7 +17,7 @@
   --radius-md: 10px;
   --radius-lg: 14px;
   --max-wide: 1120px;
-  --max-prose: 840px;
+  --max-prose: 1120px;
   --font-sans: "Plus Jakarta Sans", "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }

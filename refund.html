@@ -107,7 +107,7 @@
           <h2>2. グループ終了（<span class="inline-code">/delete</span>）と返金の流れ</h2>
           <p>本サービスには月額自動更新の定期課金はありませんが、利用終了と未使用購入残高の返金をご希望の場合は、グループ代表者が以下の手順で手続きを行えます。</p>
           <ol>
-            <li><strong>Step 1（事前確認）：</strong>Discord で <span class="inline-code">/delete</span> を実行します。代表者本人にのみ表示される画面にて、<strong>データ削除予定日（30日後）・操作が取り消せないこと・未使用購入残高は <span class="inline-code">/refund</span> で返金手続き可能なこと</strong>を確認できます。</li>
+            <li><strong>Step 1（事前確認）：</strong>Discord で <span class="inline-code">/delete</span> を実行します。代表者本人にのみ表示される画面にて、<strong>データ削除予定日（30日後）・操作が取り消せないこと・購入済みメンバー枠（<span class="inline-code">/slots</span>）は引き継がれず再作成時は再購入が必要になること・未使用購入残高は <span class="inline-code">/refund</span> で返金手続き可能なこと</strong>を確認できます。</li>
             <li><strong>Step 2（終了確定）：</strong>確認画面の「終了を確定する」ボタンを押すと、グループが終了処理状態（<span class="inline-code">CLOSING</span>）へ移行し、新規起動・招待・課金が停止します。サーバー稼働中の場合は安全停止および最終バックアップを行います。</li>
             <li><strong>Step 3（Stripe 返金実行）：</strong>未使用の購入残高の返金を希望される場合は、運営へご連絡いただくことで、管理者が <span class="inline-code">/refund</span> コマンドを実行し、購入ロットごとの残高と消費履歴を照合して二重返金を防止したうえで元の決済手段へ Stripe 経由で返金処理します。</li>
             <li><strong>Step 4（ワールド退避と完全削除）：</strong>終了確定時に 7日間有効なワールド・MOD ダウンロードリンクを代表者へ発行します。終了確定から 30日後にすべてのワールド・スナップショット・MOD ファイルを完全削除し、識別情報を削除・匿名化します。</li>

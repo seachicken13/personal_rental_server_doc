@@ -157,27 +157,30 @@
 
           <section id="modpack-howto" style="margin-top: 1.5rem; padding: 1rem 1.25rem; background: var(--surface-raised, #f8f9fa); border-left: 4px solid var(--accent, #4caf50); border-radius: 0 6px 6px 0;">
             <h3 style="margin: 0 0 0.75rem;">Modpack の導入手順（<span class="inline-code">/modpack</span>）</h3>
-            <p style="margin: 0 0 0.75rem;">Modpack とは、複数の MOD をまとめてパックにしたものです。入れたい Modpack を配布サイトで探して、その識別子（スラッグ）か URL をコマンドに貼るだけで導入できます。</p>
+            <p style="margin: 0 0 0.75rem;">Modpack とは、複数の MOD をまとめてパックにしたものです。Discord で <span class="inline-code">/modpack</span> と入力するとリストが表示されるので、入れたいものを選ぶだけです。</p>
 
-            <p><strong>Modrinth から導入する場合（おすすめ）</strong></p>
-            <ol style="margin: 0 0 1rem; padding-left: 1.5rem;">
-              <li><a href="https://modrinth.com/modpacks" target="_blank" rel="noopener">modrinth.com/modpacks</a> で入れたい Modpack を探す</li>
-              <li>Modpack のページを開き、URL の末尾にある英数字の部分（スラッグ）をコピーする<br>
-                例：<span class="inline-code">https://modrinth.com/modpack/<strong>cobblemon</strong></span> → スラッグは <span class="inline-code">cobblemon</span></li>
-              <li>Discord で <span class="inline-code">/modpack modpack:cobblemon</span> と入力して実行</li>
-              <li><span class="inline-code">/start</span> でサーバーを起動すると Modpack が自動インストールされます</li>
-            </ol>
+            <table style="width: 100%; border-collapse: collapse; margin-bottom: 0.75rem; font-size: 0.95em;">
+              <thead>
+                <tr style="background: var(--surface-alt, #e9ecef);">
+                  <th style="text-align: left; padding: 0.4rem 0.6rem;">Modpack 名</th>
+                  <th style="text-align: left; padding: 0.4rem 0.6rem;">特徴</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="padding: 0.4rem 0.6rem;"><strong>Cobblemon</strong></td><td style="padding: 0.4rem 0.6rem;">ポケモン風の MOD。野生のコブルモンを捕まえて冒険できます</td></tr>
+                <tr style="background: var(--surface-alt2, #f4f5f6);"><td style="padding: 0.4rem 0.6rem;"><strong>All the Mods 10</strong></td><td style="padding: 0.4rem 0.6rem;">500以上の MOD が詰まった大型総合パック。やり込み向けです</td></tr>
+                <tr><td style="padding: 0.4rem 0.6rem;"><strong>RLCraft</strong></td><td style="padding: 0.4rem 0.6rem;">超高難易度のサバイバルパック。死にゲーが好きな人向けです</td></tr>
+                <tr style="background: var(--surface-alt2, #f4f5f6);"><td style="padding: 0.4rem 0.6rem;"><strong>Prominence II</strong></td><td style="padding: 0.4rem 0.6rem;">独自のストーリーとクエストがある RPG 冒険パックです</td></tr>
+                <tr><td style="padding: 0.4rem 0.6rem;"><strong>Vault Hunters</strong></td><td style="padding: 0.4rem 0.6rem;">宝庫（ヴォルト）に潜ってアイテムを集めるハック＆スラッシュ系 RPG です</td></tr>
+              </tbody>
+            </table>
 
-            <p><strong>CurseForge から導入する場合</strong></p>
             <ol style="margin: 0 0 0.5rem; padding-left: 1.5rem;">
-              <li><a href="https://www.curseforge.com/minecraft/modpacks" target="_blank" rel="noopener">curseforge.com</a> で入れたい Modpack を探す</li>
-              <li>Modpack のページの URL をそのままコピーする<br>
-                例：<span class="inline-code">https://www.curseforge.com/minecraft/modpacks/all-the-mods-9</span></li>
-              <li>Discord で <span class="inline-code">/modpack modpack:（貼り付けた URL）</span> と入力して実行</li>
+              <li>Discord で <span class="inline-code">/modpack</span> と入力し、リストから選択して実行</li>
               <li><span class="inline-code">/start</span> でサーバーを起動すると Modpack が自動インストールされます</li>
             </ol>
 
-            <p style="margin: 0.75rem 0 0; font-size: 0.9em; color: var(--text-muted, #666);">※ Modpack が対応するローダー（Fabric・Forge など）やバージョンは自動で適用されます。ユーザー側での指定は不要です。<br>※ Modpack 導入後はプランが <strong>35円 / 時間</strong>（高メモリ構成）に自動切替されます。</p>
+            <p style="margin: 0.75rem 0 0; font-size: 0.9em; color: var(--text-muted, #666);">※ ローダーやバージョンは自動で適用されます。指定は不要です。<br>※ Modpack 導入後はプランが <strong>35円 / 時間</strong>（高メモリ構成）に自動切替されます。</p>
           </section>
         </article>
 

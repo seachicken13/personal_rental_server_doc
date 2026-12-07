@@ -146,7 +146,7 @@
                     <li><span class="inline-code">adventure</span>（アドベンチャー）：配布ワールドや謎解き向けで、対応する道具なしではブロックを壊せないモードです。</li>
                   </ul>
                 </li>
-                <li><span class="inline-code">pvp</span>（プレイヤー間の対人攻撃・初期値: <span class="inline-code">True</span>）：<span class="inline-code">True</span> で味方・他プレイヤーへの攻撃が有効、<span class="inline-code">False</span> で誤爆ダメージを防ぎます。</li>
+                <li><span class="inline-code">pvp</span>（プレイヤー間の対人攻撃・初期値: オン）：オンにすると他プレイヤーへの攻撃が有効になります。友達同士で遊ぶ場合はオフにすると誤爆ダメージを防げます。</li>
                 <li><span class="inline-code">seed</span>（ワールドシード値）：新規ワールド作成時の地形を決める数値・文字列です（初回起動前に指定します）。指定しない場合はランダムなシードでワールドが生成されます。</li>
                 <li><span class="inline-code">allow_member_start</span>（招待メンバーの起動・停止許可・初期値: <span class="inline-code">True</span>）：<span class="inline-code">True</span> にすると <span class="inline-code">/invite</span> したメンバーも <span class="inline-code">/start</span>・<span class="inline-code">/stop</span> を実行できます。<span class="inline-code">False</span> にすると代表者のみ操作可能になります。</li>
               </ul>
@@ -209,8 +209,8 @@
           <h2><span class="game-badge game-badge--terraria">Terraria</span> 2. Terraria（PC版）（<span class="inline-code">/game game:Terraria</span>）</h2>
           <ul>
             <li><strong>料金・構成：</strong><strong>20円 / 時間</strong>（標準スペック）。PC版最新（<span class="inline-code">1.4.6.2</span> 等）の標準サーバー（MODなし）として起動します。</li>
-            <li><strong>ワールド仕様：</strong>初回起動時に Medium サイズ（<span class="inline-code">-autocreate 2</span>）のワールドが自動生成され、停止時や10分ごとのスナップショットでクラウド保存されます。</li>
-            <li><strong>対応設定：</strong><span class="inline-code">/settings allow_member_start</span>（招待メンバーによる起動・停止許可）のみ適用されます。難易度・シード値・MOD・<span class="inline-code">/op</span> は非対応です（<span class="inline-code">/invite</span> 実行時の <span class="inline-code">キャラクター名</span> 欄には任意の識別名を入力してください）。</li>
+            <li><strong>ワールド仕様：</strong>初回起動時に Medium サイズのワールドが自動生成され、停止時や10分ごとのスナップショットでクラウド保存されます。</li>
+            <li><strong>対応設定：</strong><span class="inline-code">/settings allow_member_start</span>（招待メンバーによる起動・停止許可）のみ適用されます。難易度・シード値・MOD・<span class="inline-code">/op</span> は非対応です。<span class="inline-code">/invite</span> 実行時の <span class="inline-code">キャラクター名</span> 欄は Terraria では使われないため、誰だかわかる名前であれば何でも構いません。</li>
             <li><strong>接続方法：</strong>Terraria を起動 →「マルチプレイヤー」→「IPで参加」→ キャラクター選択 → 通知された <strong>IPアドレス</strong> とポート <strong><span class="inline-code">7777</span></strong> を入力して参加します（パスワードは空欄で接続できます）。</li>
           </ul>
         </article>
@@ -218,9 +218,9 @@
         <article id="7dtd" class="doc-article">
           <h2><span class="game-badge game-badge--7dtd">7DTD</span> 3. 7 Days to Die（<span class="inline-code">/game game:7 Days to Die</span>）</h2>
           <ul>
-            <li><strong>料金・構成：</strong><strong>35円 / 時間</strong>（高メモリ構成）。専用サーバー（標準設定・Navezgane）として起動します。</li>
+            <li><strong>料金・構成：</strong><strong>35円 / 時間</strong>（高メモリ構成）。専用サーバー（固定マップ「Navezgane」・ゾンビアポカリプスの舞台となる公式マップ）として起動します。</li>
             <li><strong>起動時間について：</strong>初回起動時はワールドの初期生成のため起動完了（Ready 通知）まで 2分前後かかる場合があります。2回目以降は保存ワールドを読み込むため高速に起動します。</li>
-            <li><strong>対応設定：</strong><span class="inline-code">/settings allow_member_start</span>（招待メンバーによる起動・停止許可）のみ適用されます。難易度・ゲームモード・MOD・<span class="inline-code">/op</span> は非対応です（<span class="inline-code">/invite</span> 実行時の <span class="inline-code">キャラクター名</span> 欄には任意の識別名を入力してください）。</li>
+            <li><strong>対応設定：</strong><span class="inline-code">/settings allow_member_start</span>（招待メンバーによる起動・停止許可）のみ適用されます。難易度・ゲームモード・MOD・<span class="inline-code">/op</span> は非対応です。<span class="inline-code">/invite</span> 実行時の <span class="inline-code">キャラクター名</span> 欄は 7 Days to Die では使われないため、誰だかわかる名前であれば何でも構いません。</li>
             <li><strong>接続方法：</strong>7 Days to Die を起動 →「ゲームに参加」→「IPに接続」→ 通知された <strong>IPアドレス</strong> とポート <strong><span class="inline-code">26900</span></strong> を入力して参加します。</li>
           </ul>
         </article>

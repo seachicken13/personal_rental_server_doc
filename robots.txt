@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seachicken13.github.io/personal_rental_server_doc/sitemap.xml

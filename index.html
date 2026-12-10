@@ -76,14 +76,14 @@
                   <span class="workflow-step">01</span>
                   <div>
                     <span class="workflow-cmd">/create ・ /game</span>
-                    <p class="workflow-desc">グループと専用ワールド領域を作成し、遊ぶゲーム（Minecraft / Terraria / 7DTD）を選択します。</p>
+                    <p class="workflow-desc">グループを作成し、遊ぶゲーム（Minecraft / Terraria / 7DTD）を選択します。条件を満たす先着20グループは <strong>/create 時点で残高100円＋仮4人枠（7日間）</strong> が即付与され、チャージなしでそのまま体験できます。</p>
                   </div>
                 </li>
                 <li class="workflow-item">
                   <span class="workflow-step">02</span>
                   <div>
-                    <span class="workflow-cmd">/charge ・ /slots ・ /invite</span>
-                    <p class="workflow-desc">代表者が Stripe Checkout で残高チャージ（300円〜）後、<strong>代表者自身を含む</strong>人数分のメンバー登録枠を購入（100円/人・30日）し、仲間を招待します。条件を満たす先着20グループは初めてメンバーを招待したタイミングで初回お試し残高100円分（7日間・稼働料専用）が付与されます。</p>
+                    <span class="workflow-cmd">/invite（継続時は /charge ・ /slots）</span>
+                    <p class="workflow-desc">仲間をグループに招待します（仮4人枠内なら0円でOK）。継続利用や5人以上で利用する場合は、代表者が Stripe Checkout で残高チャージ（300円〜）後、<strong>代表者自身を含む</strong>人数分のメンバー登録枠を購入（100円/人・30日）します。</p>
                   </div>
                 </li>
                 <li class="workflow-item">
@@ -314,7 +314,7 @@
 
         <div class="problem-cta-bar">
           <p class="problem-cta-copy">
-            <strong>先着20グループ限定：</strong>初回 <span class="inline-code">/invite</span> でお試し100円無料 ＋ 初回チャージ最大 +200円ボーナス実施中！
+            <strong>先着20グループ限定：</strong>クレカ不要・<span class="inline-code">/create</span> で <strong>0円お試し（残高100円＋仮4人枠・7日間）</strong> ＋ 初回チャージ最大 +200円ボーナス実施中！
           </p>
           <div class="problem-cta-actions">
             <a href="https://discord.com/oauth2/authorize?client_id=1577710087324303380&scope=bot+applications.commands&permissions=117760" target="_blank" rel="noopener" class="btn-neon">Discord に Bot を招待する</a>
@@ -376,9 +376,9 @@
                 <td>クレジットカード・Apple Pay・Google Pay 対応。有効期限は最終チャージ日から 180日間。</td>
               </tr>
               <tr>
-                <td><strong>初回お試し残高（先着20グループ限定）</strong></td>
-                <td class="price-cell">100円分 無料</td>
-                <td>有効期限は付与日から 7日間。作成から30日以上経過した Discord アカウントが対象（同一サーバー・同一代表者につき各1回限り）。</td>
+                <td><strong>初回お試し特典（先着20グループ限定）</strong></td>
+                <td class="price-cell">残高100円＋仮4人枠 無料</td>
+                <td><span class="inline-code">/create</span> 時に即付与（有効期限 7日間）。クレカ不要で1晩お試し可能。作成から30日以上経過した Discord アカウントが対象（同一サーバー・同一代表者につき各1回限り）。</td>
               </tr>
               <tr>
                 <td><strong>初回チャージ増量ボーナス</strong></td>
@@ -453,7 +453,7 @@
                   <div class="dc-avatar">🤖</div>
                   <div class="dc-msg-body">
                     <span class="dc-username">ちょい鯖 Bot</span><span class="dc-badge">アプリ</span>
-                    <p>✅ グループ <code>grp_xxxx</code> を作成しました。<br>メンバーを <code>/invite</code> で招待すると、条件を満たす場合に初回お試し残高 <strong>100円分</strong>（先着20組・7日間有効）が付与されます。</p>
+                    <p>✅ グループ <code>grp_xxxx</code> を作成しました。<br>🎉 初回お試し特典として <strong>残高100円＋仮4人枠（7日間有効）</strong> を付与しました！チャージ不要でこのまま <code>/start</code> を体験できます。</p>
                   </div>
                 </div>
               </div>
@@ -572,7 +572,7 @@
               <tr>
                 <td><span class="inline-code">/create</span><br><small>引数なし</small></td>
                 <td>全員<br><small>チャンネル全員</small></td>
-                <td>このサーバー用の新規グループを作成します。その後 <span class="inline-code">/charge</span>・<span class="inline-code">/slots</span>（2人枠以上）を購入し、<span class="inline-code">/invite</span> で初めてメンバーを招待したタイミングで、条件を満たす先着20グループに初回お試し残高100円分（7日間有効・稼働料専用）が付与されます。</td>
+                <td>このサーバー用の新規グループを作成します。条件を満たす先着20グループには、実行時点で初回お試し特典として <strong>残高100円分＋仮4人枠（7日間有効）</strong> が即付与され、チャージなしで <span class="inline-code">/invite</span>・<span class="inline-code">/start</span> を体験できます。</td>
               </tr>
               <tr>
                 <td><span class="inline-code">/game</span><br><small>必須: <span class="inline-code">game</span>（選択肢から選択）<br>例: <span class="inline-code">/game game:Terraria</span></small></td>
